@@ -30,6 +30,7 @@ def nama_fungsi(parameterFormal1, parameterFormalN):
 # Format pemanggilan fungsi
 var = nama_fungsi(parameterAktual1, parameterAktualN)  # jika ada return
 nama_fungsi(parameterAktual1, parameterAktual)  # jika fungsi tidak mengembalikan nilai
+```
 
 Pada format di atas, dapat disimpulkan bahwa aturan dalam pendefinisian fungsi adalah sebagai berikut:
 
