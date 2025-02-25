@@ -71,7 +71,7 @@ print(f"Luas Segitiga: {hasilLuas}")
 
 ## 2.2 Fungsi Tanpa Pengembalian nilai
 
-Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam bodynya. Perhatikan conth beriku:
+Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam body. Perhatikan conth beriku:
 
 ```python
 def kategori_usia(umur):
@@ -146,3 +146,16 @@ Pada kode di atas, `nama`, `nim` adalah parameter wajib, sedangkan `email`, dan 
 Parameter opsional boleh tidak diisi.
 Apabila parameter opsional diisi, maka wajib menuliskan nama parameter formal yang ingin diisi.
 Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah atau ditukar (namun, tidak antara parameter wajib).
+
+# Latihan Soal
+## Study Case
+
+Ada urutan angka dari 1-1000, buatlah fungsi untuk menentukan bilangan yang memiliki digit _n1_ yang tidak habis dibagi _n2_ dan habis dibagi _n3_
+
+catatan: _n1_, _n2_, _n3_ merupakan inputan user
+
+Kriteria:
+**Input Format**: Berupa 3 kali inputan secara berurutan 
+**Output Format**: Terdapat 2 output. Baris pertama menampilakan bilangan-bilangan yang sesuai dengan study case dengan dipisahkan tanda spasi " ". Baris kedua berisi banyak bilangan-bilangan yang muncul.
+
+ 
