@@ -17,4 +17,17 @@ Ada beberapa keuntungan mengunakan atau membuat fungsi:
 
 ## Fungsi dalam  bahasa Python
 
-Dalam Pyhton, fungsi dituliskan dengan statement <code>def</code>
+Dalam Pyhton, fungsi dituliskan dengan statement <code>def</code>. Fungsi dapat ditulis sera diapnggil dalam format berikut:
+
+```python
+# Format pendefinisian fungsi
+def nama_fungsi(parameterFormal1, parameterFormalN):
+    # function body / process
+    # function body / process
+    # function body / process
+    return returned_variable  # opsional, sesuai kebutuhan
+
+# Format pemanggilan fungsi
+var = nama_fungsi(parameterAktual1, parameterAktualN)  # jika ada return
+nama_fungsi(parameterAktual1, parameterAktual)  # jika fungsi tidak mengembalikan nilai
+
