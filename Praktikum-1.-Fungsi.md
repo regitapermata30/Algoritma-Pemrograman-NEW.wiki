@@ -58,3 +58,69 @@ def luasSegitiga(alas, tinggi):
 	result = 0.5*alas*tinggi
 	return result
 ```
+Pada fungsi tersebut, `result` memiliki arti bahwa fungsi `luasSegitiga` mengembalikan nilai dari variabel `result` ke program utama. Sehingga ketika memanggil fungsi tersebut, nilai dari variabel `result` perlu disimpan di dalam variabel di program utama seperti berikut:
+
+```python
+def luasSegitiga(alas, tinggi):
+	result = 0.5*alas*tinggi
+	return result
+
+hasilLuas = luasSegitiga(10, 10)
+print(f"Luas Segitiga: {hasilLuas}")
+```
+
+## 2.2 Fungsi Tanpa Pengembalian nilai
+
+Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam bodynya. Perhatikan conth beriku:
+
+```python
+def cek_ganjil_genap(angka):
+    if angka % 2 == 0:
+        print(f"{angka} adalah bilangan genap.")
+    else:
+        print(f"{angka} adalah bilangan ganjil.")
+
+cek_ganjil_genap(7)  # Output: 7 adalah bilangan ganjil.
+cek_ganjil_genap(10) # Output: 10 adalah bilangan genap.
+```
+Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai None (yangmana artinya adalah 'tidak ada').
+
+2.3 Fungsi dengan Parameter dan Tanpa Parameter
+
+Fungis dengan parameter adalah fungsi yang memiliki satau atau lebih paramter sebagai input dari fungsi tersebut (seperti beberapa contoh diatas). Namnu tidak semua fungsi memiliki parameter, ada saat dimana fungsi tidak perlu memiliki paramter yang disebut fungsitanpa parameter, berikut contohnya:
+
+```python
+def menuWarungWakJo():
+    print("=======================")
+    print("   Menu Warung Wak Jo  ")
+    print("=======================")
+    print("1. Kopi Hitam - Bikin Melek!")
+    print("2. Es Kopi Susu - Bikin Adem!")
+    print("3. Teh Manis - Bikin Senyum!")
+    print("4. Roti Bakar - Temannya Ngopi!")
+```
+Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terbatas hanya di situ, fungsi tanpa parameter juga bisa mengembalikan nilai.
+
+2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
+
+arameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
+
+```python
+def dataDiri(nama, nim, email="Belum punya, masih pakai surat merpati", kebangsaan="Warga Bumi Datar"):
+    print("📌 Data Diri Mahasiswa 📌")
+    print(f"🔹 Nama       : {nama}")
+    print(f"🔹 NIM        : {nim}")
+    print(f"🔹 Email      : {email}")
+    print(f"🔹 Kebangsaan : {kebangsaan}")
+    print()
+
+# Pemanggilan fungsi dengan berbagai variasi
+dataDiri("Ujang Saputra", 12345678) # boleh tidak diisi
+dataDiri("Siti Aminah", 87654321, email="sitiaminah@mail.com") # boleh diisi
+dataDiri("Budi Santoso", 11223344, kebangsaan="Indonesia", email="budi.santoso@kampus.ac.id") # posisinya boleh diubah
+```
+Pada kode di atas, `nama`, `nim` adalah parameter wajib, sedangkan `email`, dan `kebangsaan` adalah parameter opsional. Perhatikan bahwa:
+
+Parameter opsional boleh tidak diisi.
+Apabila parameter opsional diisi, maka wajib menuliskan nama parameter formal yang ingin diisi.
+Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah atau ditukar (namun, tidak antara parameter wajib).
