@@ -74,14 +74,36 @@ print(f"Luas Segitiga: {hasilLuas}")
 Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam bodynya. Perhatikan conth beriku:
 
 ```python
-def cek_ganjil_genap(angka):
-    if angka % 2 == 0:
-        print(f"{angka} adalah bilangan genap.")
-    else:
-        print(f"{angka} adalah bilangan ganjil.")
+def kategori_usia(umur):
+    print(f"Usia Anda: {umur} tahun")
 
-cek_ganjil_genap(7)  # Output: 7 adalah bilangan ganjil.
-cek_ganjil_genap(10) # Output: 10 adalah bilangan genap.
+    # Menentukan kategori usia
+    if umur < 0:
+        print("Usia tidak valid!")
+    elif 0 <= umur <= 5:
+        print("Anda masih balita.")
+        print("Jangan lupa banyak bermain dan belajar!")
+    elif 6 <= umur <= 12:
+        print("Anda masih anak-anak.")
+        print("Tetap semangat belajar di sekolah!, jangan main aja")
+    elif 13 <= umur <= 17:
+        print("Anda seorang remaja.")
+        print("Saatnya mengeksplorasi banyak hal baru.")
+    elif 18 <= umur <= 25:
+        print("Anda seorang dewasa muda.")
+        print("Mulai bangun masa depan dan kembangkan keterampilan.")
+    elif 26 <= umur <= 45:
+        print("Anda seorang dewasa.")
+        print("Fokus pada karier dan kehidupan keluarga.")
+    elif 46 <= umur <= 60:
+        print("Anda seorang paruh baya.")
+        print("Perbanyak berdoa kepada tuhan yaa!")
+    else:
+        print("Anda seorang lansia.")
+        print("Nikmati hidup dengan tenang dan sehat.")
+
+    print("Terima kasih telah menggunakan layanan kami!\n")  
+
 ```
 Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai None (yangmana artinya adalah 'tidak ada').
 
