@@ -15,4 +15,6 @@ Ada beberapa keuntungan mengunakan atau membuat fungsi:
 2. Memudahkan Perbaikan (Gampang Diperbaiki Jika Ada Kesalahan)
 3. Membantu Membagi Tugas (Lebih Terstruktur & Teratur)
 
-## Fungsi dalam Python
+## Fungsi dalam  bahasa Python
+
+Dalam Pyhton, fungsi dituliskan dengan statement 'def'
