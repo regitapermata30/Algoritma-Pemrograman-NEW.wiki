@@ -17,7 +17,7 @@ Ada beberapa keuntungan mengunakan atau membuat fungsi:
 
 ## 2. Fungsi dalam  bahasa Python
 
-Dalam Pyhton, fungsi dituliskan dengan statement <code>def</code>. Fungsi dapat ditulis sera diapnggil dalam format berikut:
+Dalam Pyhton, fungsi dituliskan dengan statement `def`. Fungsi dapat ditulis sera diapnggil dalam format berikut:
 
 ```python
 # Format pendefinisian fungsi
@@ -34,15 +34,21 @@ nama_fungsi(parameterAktual1, parameterAktual)  # jika fungsi tidak mengembalika
 
 Pada format di atas, dapat disimpulkan bahwa aturan dalam pendefinisian fungsi adalah sebagai berikut:
 
-1. Gunakan statement def untuk mendefinisikan fungsi, diikuti dengan nama fungsi.
+1. Gunakan statement <code>def</code> untuk mendefinisikan fungsi, diikuti dengan nama fungsi.
 2. Setelah nama fungsi, tuliskan daftar nama parameter formal (nama variabel sebagai input fungsi) di dalam tanda kurung. Kemudian, diakhiri dengan tanda titik dua (:).
-3. Badan fungsi (function body) adalah kode program untuk melakukan proses di dalam fungsi. Function body wajib terindentasi.
-4. Pengembalian nilai (menggunakan statement return) dilakukan secara opsional (sesuaikan dengan proses apa yang ingin dilakukan). Statement return tidak selalu berada di akhir fungsi, namun perlu diingat bahwa fungsi akan langsung berhenti ketika mencapai syntax tersebut. Gunakan sesuai kebutuhan.
+3. Badan fungsi (_function body_) adalah kode program untuk melakukan proses di dalam fungsi. Function body wajib terindentasi.
+4. Pengembalian nilai (menggunakan statement <code>return</code>) dilakukan secara opsional (sesuaikan dengan proses apa yang ingin dilakukan). Statement return tidak selalu berada di akhir fungsi, namun perlu diingat bahwa fungsi akan langsung berhenti ketika mencapai syntax tersebut. Gunakan sesuai kebutuhan.
 
 Sedangkan, aturan dalam pemanggilan fungsi adalah sebagai berikut:
 
-1. Pemanggilan fungsi dilakukan dengan menuliskan nama fungsi (tanpa def), kemudian menuliskan daftar parameter aktual (nilai / variabel dari luar fungsi yang ingin di-passing ke fungsi).
+1. Pemanggilan fungsi dilakukan dengan menuliskan nama fungsi (tanpa <code>def</code>), kemudian menuliskan daftar parameter aktual (nilai / variabel dari luar fungsi yang ingin di-passing ke fungsi).
 2. Jika fungsi mengembalikan nilai, panggil fungsi untuk disimpan dalam variabel.
 3. Jika fungsi tidak mengembalikan nilai, panggil fungsi tanpa disimpan dalam variabel.
 
 Subbab-subbab selanjutnya menjelaskan jenis-jenis fungsi dalam Python.
+
+## 2.1 Fungsi Dengan Pengembalian Nilai
+
+Fungsi disebut sebagai fungsi dengan pengembalian nilai jika menggunakan kata kunci <code>return</code>) untuk mengembalikan hasil dari suatu operasi. Berikut contohnya:
+
+```
