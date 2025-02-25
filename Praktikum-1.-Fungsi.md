@@ -129,11 +129,11 @@ arameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil
 
 ```python
 def dataDiri(nama, nim, email="Belum punya, masih pakai surat merpati", kebangsaan="Warga Bumi Datar"):
-    print("📌 Data Diri Mahasiswa 📌")
-    print(f"🔹 Nama       : {nama}")
-    print(f"🔹 NIM        : {nim}")
-    print(f"🔹 Email      : {email}")
-    print(f"🔹 Kebangsaan : {kebangsaan}")
+    print("Data Diri Mahasiswa")
+    print(f"Nama       : {nama}")
+    print(f"NIM        : {nim}")
+    print(f"Email      : {email}")
+    print(f"Kebangsaan : {kebangsaan}")
     print()
 
 # Pemanggilan fungsi dengan berbagai variasi
@@ -160,4 +160,15 @@ Kriteria:
 
 **Output Format**: Terdapat 2 output. Baris pertama menampilakan bilangan-bilangan yang sesuai dengan study case dengan dipisahkan tanda spasi " ". Baris kedua berisi banyak bilangan-bilangan yang muncul.
 
- 
+**Sample Input **
+```
+4
+7
+5
+```
+
+**Sample Output **
+```
+400 435 470 540 645 
+5
+```
