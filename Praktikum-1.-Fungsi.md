@@ -150,9 +150,9 @@ Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah ata
 # Latihan Soal
 ## Study Case
 
-Ada urutan angka dari 1-500, buatlah fungsi untuk menentukan bilangan yang memiliki digit n<sub>1</sub> yang tidak habis dibagi <math>n_2</math> dan habis dibagi <math>n_3</math>
+Ada urutan angka dari 1-500, buatlah fungsi untuk menentukan bilangan yang memiliki digit _n<sub>1</sub>_ yang tidak habis dibagi _n<sub>2</sub>_ dan habis dibagi _n<sub>3</sub>_
 
-catatan: <math>n_1, n_2, \text{ dan } n_3</math> merupakan inputan user
+catatan: _n<sub>1</sub>_, _n<sub>2</sub>_,  dan _n<sub>3</sub>_ merupakan inputan user
 
 **Kriteria**:
 
