@@ -160,7 +160,7 @@ catatan: _n1_, _n2_, _n3_ merupakan inputan user
 
 **Output Format**: Terdapat 2 output. Baris pertama menampilakan bilangan-bilangan yang sesuai dengan study case dengan dipisahkan tanda spasi " ". Baris kedua berisi banyak bilangan-bilangan yang muncul.
 
-**Sample Input **
+**Sample Input**
 
 ```
 4
@@ -168,7 +168,7 @@ catatan: _n1_, _n2_, _n3_ merupakan inputan user
 5
 ```
 
-**Sample Output **
+**Sample Output**
 
 ```
 400 435 470 540 645 
