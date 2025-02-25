@@ -163,14 +163,14 @@ catatan: _n1_, _n2_, _n3_ merupakan inputan user
 **Sample Input**
 
 ```
-4
-7
-5
+8
+6
+9
 ```
 
 **Sample Output**
 
 ```
-400 435 470 540 645 
-5
+81 189 387 
+3
 ```
