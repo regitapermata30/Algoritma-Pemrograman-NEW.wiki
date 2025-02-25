@@ -17,4 +17,4 @@ Ada beberapa keuntungan mengunakan atau membuat fungsi:
 
 ## Fungsi dalam  bahasa Python
 
-Dalam Pyhton, fungsi dituliskan dengan statement 'def'
+Dalam Pyhton, fungsi dituliskan dengan statement <code>def</code>
