@@ -11,9 +11,9 @@ Fungsi (_function_) dalam bahasa pemrograman merupakan sebuah blok kode yang dir
 ![](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/raw/master/images/function%20in%20programming.png)
 
 Ada beberapa keuntungan mengunakan atau membuat fungsi:
-1. Menghemat Waktu (Bisa Dipakai Berulang Kali)
-2. Memudahkan Perbaikan (Gampang Diperbaiki Jika Ada Kesalahan)
-3. Membantu Membagi Tugas (Lebih Terstruktur & Teratur)
+1. Menggunakan kembali kode program tanpa menulisnya ulang.
+2. Memudahkan perbaikan (Gampang Diperbaiki Jika Ada Kesalahan)
+3. Membantu membagi tugas (Lebih Terstruktur & Teratur)
 
 ## 2. Fungsi dalam  bahasa Python
 
@@ -31,3 +31,17 @@ def nama_fungsi(parameterFormal1, parameterFormalN):
 var = nama_fungsi(parameterAktual1, parameterAktualN)  # jika ada return
 nama_fungsi(parameterAktual1, parameterAktual)  # jika fungsi tidak mengembalikan nilai
 
+Pada format di atas, dapat disimpulkan bahwa aturan dalam pendefinisian fungsi adalah sebagai berikut:
+
+1. Gunakan statement def untuk mendefinisikan fungsi, diikuti dengan nama fungsi.
+2. Setelah nama fungsi, tuliskan daftar nama parameter formal (nama variabel sebagai input fungsi) di dalam tanda kurung. Kemudian, diakhiri dengan tanda titik dua (:).
+3. Badan fungsi (function body) adalah kode program untuk melakukan proses di dalam fungsi. Function body wajib terindentasi.
+4. Pengembalian nilai (menggunakan statement return) dilakukan secara opsional (sesuaikan dengan proses apa yang ingin dilakukan). Statement return tidak selalu berada di akhir fungsi, namun perlu diingat bahwa fungsi akan langsung berhenti ketika mencapai syntax tersebut. Gunakan sesuai kebutuhan.
+
+Sedangkan, aturan dalam pemanggilan fungsi adalah sebagai berikut:
+
+1. Pemanggilan fungsi dilakukan dengan menuliskan nama fungsi (tanpa def), kemudian menuliskan daftar parameter aktual (nilai / variabel dari luar fungsi yang ingin di-passing ke fungsi).
+2. Jika fungsi mengembalikan nilai, panggil fungsi untuk disimpan dalam variabel.
+3. Jika fungsi tidak mengembalikan nilai, panggil fungsi tanpa disimpan dalam variabel.
+
+Subbab-subbab selanjutnya menjelaskan jenis-jenis fungsi dalam Python.
