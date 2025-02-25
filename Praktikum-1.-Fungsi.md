@@ -7,3 +7,4 @@
 
 ## 1. Definisi Fungsi
 
+Fungsi (_function_) dalam bahasa pemrograman merupakan sebuah blok kode yang dirancang untuk melakukan tugas tertentu secara berulang-kali dengan cara memanggil namanya. Fungsi biasanya membutuhkan input (tapi tidak selalu),melakukan suatu proses, kemudian mengembalikan (return) atau menampilkan hasil prosesnya. Maka dari itu, fungsi juga biasanya disebut sub-program atau sub-routine karena memenuhi definisi dari program, hanya saja fungsi terletak di dalam program utama. Fungsi dapat bersifat **built-in** (bawaan bahasa pemrograman) atau **user-defined** (dibuat oleh pengguna).
