@@ -18,7 +18,7 @@ Ada beberapa keuntungan mengunakan atau membuat fungsi:
 
 ## 2. Fungsi dalam  bahasa Python
 
-Dalam Pyhton, fungsi dituliskan dengan statement `def`. Fungsi dapat ditulis sera diapnggil dalam format berikut:
+Dalam Pyhton, fungsi dituliskan dengan statement `def`. Fungsi dapat ditulis serta dipanggil dalam format berikut:
 
 ```python
 # Format pendefinisian fungsi
