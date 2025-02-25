@@ -107,7 +107,7 @@ def kategori_usia(umur):
 ```
 Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai None (yangmana artinya adalah 'tidak ada').
 
-2.3 Fungsi dengan Parameter dan Tanpa Parameter
+## 2.3 Fungsi dengan Parameter dan Tanpa Parameter
 
 Fungis dengan parameter adalah fungsi yang memiliki satau atau lebih paramter sebagai input dari fungsi tersebut (seperti beberapa contoh diatas). Namnu tidak semua fungsi memiliki parameter, ada saat dimana fungsi tidak perlu memiliki paramter yang disebut fungsitanpa parameter, berikut contohnya:
 
@@ -123,7 +123,7 @@ def menuWarungWakJo():
 ```
 Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terbatas hanya di situ, fungsi tanpa parameter juga bisa mengembalikan nilai.
 
-2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
+## 2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
 
 arameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
 
