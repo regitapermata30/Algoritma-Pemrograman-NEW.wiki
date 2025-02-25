@@ -52,4 +52,7 @@ Subbab-subbab selanjutnya menjelaskan jenis-jenis fungsi dalam Python.
 
 Fungsi disebut sebagai fungsi dengan pengembalian nilai jika menggunakan kata kunci `return` untuk mengembalikan hasil dari suatu operasi. Berikut contohnya:
 
-```
+```# Fungsi untuk menghitung luas segitiga, jika diketahui panjang alas dan tingginya.
+def luasSegitiga(alas, tinggi):
+	result = 0.5*alas*tinggi
+	return result```
