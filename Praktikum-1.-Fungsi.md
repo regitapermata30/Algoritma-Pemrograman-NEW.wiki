@@ -1,9 +1,9 @@
 # Outline
  
 1. Definisi Fungsi
-2. Struktur Penulisan Fungsi
-3. Contoh Deklarasi Fungsi
-4. Pemanggilan Fungsi
+2. Fungsi Dalam Bahasa Python
+3. Prosedur
+4. Fungsi Lambda
 
 ## 1. Definisi Fungsi
 
