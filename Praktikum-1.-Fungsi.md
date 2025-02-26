@@ -209,6 +209,41 @@ lambda argumen: ekspresi
 # ekspresi → Operasi atau perhitungan yang akan dikembalikan sebagai output.
 ```
 
+## 4.1 Lambda Dengan Argumen
+
+```python
+kuadrat = lambda x: x ** 2
+print(kuadrat(4))  # Output: 16
+
+tambah = lambda a, b: a + b
+print(tambah(3, 5))  # Output: 8
+```
+Lambda dengan satu atau lebih argumen seperti contoh diatas dapat digunakan dalam perhtungan matematika sederhana
+
+## 4.2 Lambda dengan Kondisional
+
+Dalam fungsi lambda, kita tidak hanya bisa menuliskan operasi matematika sebagai tubuh fungsinya. Kita juga dapat melakukan percabangan, walaupun formatnya sedikit berbeda dan tricky daripada menggunakan percabangan biasa tanpa fungsi lambda. Perhatikan contoh berikut:
+
+```python
+cek_genap = lambda x: "Genap" if x % 2 == 0 else "Ganjil"
+print(cek_genap(7))  # Output: Ganjil
+```
+Fungsi lambda yang menggunakan `if-else` untuk menentukan apakah suatu angka `ganjil` atau `genap`. Jika angka habis dibagi 2, fungsi mengembalikan `"Genap"`, jika tidak, mengembalikan `"Ganjil"`.
+
+Syntax elif tidak di-support dalam fungsi lambda, namun kita bisa mengakalinya dengan menggunakan format berikut:
+
+```python
+var = lambda parameter : ekspresi_1 if kondisi_2 else (ekspresi_2 if kondisi_2 else ekspresi_3)
+```
+Karena syntax elif tidak ada, kita bisa mengakalinya dengan menggunakan syntax else. Pada saat masuk ke kondisi else, masukkan kondisi if untuk menggantikan kegunaan dari elif. Perhatikan contoh pengembangan kelulusan mahasiswa di bawah ini:
+
+```python
+lulusOrNot = lambda nilai : print("A") if nilai <= 100 and nilai > 80 else (print("B") if nilai <= 80 and nilai > 60 else print("C"))
+
+nilaiFaisal = 67
+lulusOrNot(nilaiFaisal)
+```
+
 # Latihan Soal
 ## Study Case
 
