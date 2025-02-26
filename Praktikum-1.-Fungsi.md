@@ -171,6 +171,44 @@ sapa()  # Output: Halo, Selamat Datang!
 ```
 Fungsi sapa() hanya mencetak teks tanpa menerima parameter.
 
+## 3.3 Prosedur Dengan Parameter Default (Opsional)
+
+```python
+def sapa_waktu(nama, waktu="Pagi"):
+    print(f"Selamat {waktu}, {nama}!")
+
+sapa_waktu("Siti")  # Output: Selamat Pagi, Siti!
+sapa_waktu("Rudi", "Malam")  # Output: Selamat Malam, Rudi!
+```
+Jika parameter `waktu` tidak diisi, maka nilai default `"Pagi"` akan digunakan.
+
+## 3.4 Prosedur dengan Banyak Parameter (Variadic Function)
+
+```python
+def cetak_nama(*nama):
+    for n in nama:
+        print(f"Halo, {n}!")
+
+cetak_nama("Andi", "Budi", "Cici")  
+# Output:
+# Halo, Andi!
+# Halo, Budi!
+# Halo, Cici!
+```
+`*args` memungkinkan fungsi menerima banyak parameter dalam satu kali pemanggilan.
+
+## 4. Fungsi Lambda
+
+Fungsi lambda adalah fungsi anonim (tanpa nama) dalam Python yang digunakan untuk mendefinisikan fungsi sederhana dalam satu baris. Lambda umumnya digunakan untuk operasi yang cepat dan sederhana tanpa harus membuat fungsi dengan `def`.
+
+```python
+lambda argumen: ekspresi
+
+# lambda → Kata kunci untuk mendefinisikan fungsi lambda.
+# argumen → Input yang diterima oleh fungsi.
+# ekspresi → Operasi atau perhitungan yang akan dikembalikan sebagai output.
+```
+
 # Latihan Soal
 ## Study Case
 
