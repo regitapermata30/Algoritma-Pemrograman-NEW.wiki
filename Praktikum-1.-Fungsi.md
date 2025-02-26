@@ -230,12 +230,12 @@ print(cek_genap(7))  # Output: Ganjil
 ```
 Fungsi lambda yang menggunakan `if-else` untuk menentukan apakah suatu angka `ganjil` atau `genap`. Jika angka habis dibagi 2, fungsi mengembalikan `"Genap"`, jika tidak, mengembalikan `"Ganjil"`.
 
-Syntax elif tidak di-support dalam fungsi lambda, namun kita bisa mengakalinya dengan menggunakan format berikut:
+Syntax `elif` tidak di-support dalam fungsi `lambda`, namun kita bisa mengakalinya dengan menggunakan format berikut:
 
 ```python
 var = lambda parameter : ekspresi_1 if kondisi_2 else (ekspresi_2 if kondisi_2 else ekspresi_3)
 ```
-Karena syntax elif tidak ada, kita bisa mengakalinya dengan menggunakan syntax else. Pada saat masuk ke kondisi else, masukkan kondisi if untuk menggantikan kegunaan dari elif. Perhatikan contoh pengembangan kelulusan mahasiswa di bawah ini:
+Karena syntax `elif` tidak ada, kita bisa mengakalinya dengan menggunakan syntax `else`. Pada saat masuk ke kondisi `else`, masukkan kondisi `if` untuk menggantikan kegunaan dari `elif`. Perhatikan contoh pengembangan kelulusan mahasiswa di bawah ini:
 
 ```python
 lulusOrNot = lambda nilai : print("A") if nilai <= 100 and nilai > 80 else (print("B") if nilai <= 80 and nilai > 60 else print("C"))
@@ -295,4 +295,49 @@ Nama pemesan : Budi
 Film yang dipilih : Rumah Melayang
 Jumlah tiket : 6
 ```
+
+## Study Case 3
+
+Gunakan fungsi lambda untuk mengecek sebuah angka, pengecekan terdiri dari 3 tipe yaitu, positif, negatif dan nol.
+
+**Kriteria**:
+
+**Input Format**: Inputan angka 
+
+**Sample Input 1**
+
+```
+3
+```
+
+**Sample Output 1**
+
+```
+Positif
+```
+
+**Sample Input 2**
+
+```
+-9
+```
+
+**Sample Output 2**
+
+```
+Positif
+```
+
+**Sample Input 3**
+
+```
+0
+```
+
+**Sample Output 3**
+
+```
+Nol
+```
+
 
