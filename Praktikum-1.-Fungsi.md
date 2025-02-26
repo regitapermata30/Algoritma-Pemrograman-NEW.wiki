@@ -48,7 +48,7 @@ Sedangkan, aturan dalam pemanggilan fungsi adalah sebagai berikut:
 
 Subbab-subbab selanjutnya menjelaskan jenis-jenis fungsi dalam Python.
 
-## 2.1 Fungsi Dengan Pengembalian Nilai
+## 2.1. Fungsi Dengan Pengembalian Nilai
 
 Fungsi disebut sebagai fungsi dengan pengembalian nilai jika menggunakan kata kunci `return` untuk mengembalikan hasil dari suatu operasi. Berikut contohnya:
 
@@ -69,7 +69,7 @@ hasilLuas = luasSegitiga(10, 10)
 print(f"Luas Segitiga: {hasilLuas}")
 ```
 
-## 2.2 Fungsi Tanpa Pengembalian nilai
+## 2.2. Fungsi Tanpa Pengembalian nilai
 
 Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam body. Perhatikan conth beriku:
 
@@ -107,7 +107,7 @@ def kategori_usia(umur):
 ```
 Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai None (yangmana artinya adalah 'tidak ada').
 
-## 2.3 Fungsi dengan Parameter dan Tanpa Parameter
+## 2.3. Fungsi dengan Parameter dan Tanpa Parameter
 
 Fungis dengan parameter adalah fungsi yang memiliki satau atau lebih paramter sebagai input dari fungsi tersebut (seperti beberapa contoh diatas). Namnu tidak semua fungsi memiliki parameter, ada saat dimana fungsi tidak perlu memiliki paramter yang disebut fungsitanpa parameter, berikut contohnya:
 
@@ -123,7 +123,7 @@ def menuWarungWakJo():
 ```
 Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terbatas hanya di situ, fungsi tanpa parameter juga bisa mengembalikan nilai.
 
-## 2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
+## 2.4. Fungsi dengan Parameter Wajib dan/atau Opsional
 
 Parameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
 
@@ -151,7 +151,7 @@ Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah ata
 
 Dalam bahasa pemrograman Python, prosedur adalah fungsi tanpa nilai kembali (`return`) yang digunakan untuk menjalankan serangkaian instruksi tanpa mengembalikan hasil. Prosedur biasanya digunakan untuk mencetak output, mengubah data, atau menjalankan tugas tertentu dalam program. Prosedur dideklarasikan menggunakan kata kunci `def`, tetapi tidak menggunakan return untuk mengembalikan nilai.
 
-## 3.1 Prosedur Dengan Parameter
+## 3.1. Prosedur Dengan Parameter
 
 ```python
 def sapa_nama(nama):
@@ -161,7 +161,7 @@ sapa_nama("Budi")  # Output: Halo, Budi! Selamat datang!
 ```
 Fungsi `sapa_nama(nama)` menerima satu parameter nama dan mencetak pesan yang sesuai.
 
-## 3.2 Prosedur Tanpa Parameter
+## 3.2. Prosedur Tanpa Parameter
 
 ```python
 def sapa():
@@ -171,7 +171,7 @@ sapa()  # Output: Halo, Selamat Datang!
 ```
 Fungsi sapa() hanya mencetak teks tanpa menerima parameter.
 
-## 3.3 Prosedur Dengan Parameter Default (Opsional)
+## 3.3. Prosedur Dengan Parameter Default (Opsional)
 
 ```python
 def sapa_waktu(nama, waktu="Pagi"):
@@ -182,7 +182,7 @@ sapa_waktu("Rudi", "Malam")  # Output: Selamat Malam, Rudi!
 ```
 Jika parameter `waktu` tidak diisi, maka nilai default `"Pagi"` akan digunakan.
 
-## 3.4 Prosedur dengan Banyak Parameter (Variadic Function)
+## 3.4. Prosedur dengan Banyak Parameter (Variadic Function)
 
 ```python
 def cetak_nama(*nama):
@@ -209,7 +209,7 @@ lambda argumen: ekspresi
 # ekspresi → Operasi atau perhitungan yang akan dikembalikan sebagai output.
 ```
 
-## 4.1 Lambda Dengan Argumen
+## 4.1. Lambda Dengan Argumen
 
 ```python
 kuadrat = lambda x: x ** 2
@@ -220,7 +220,7 @@ print(tambah(3, 5))  # Output: 8
 ```
 Lambda dengan satu atau lebih argumen seperti contoh diatas dapat digunakan dalam perhtungan matematika sederhana
 
-## 4.2 Lambda dengan Kondisional
+## 4.2. Lambda dengan Kondisional
 
 Dalam fungsi lambda, kita tidak hanya bisa menuliskan operasi matematika sebagai tubuh fungsinya. Kita juga dapat melakukan percabangan, walaupun formatnya sedikit berbeda dan tricky daripada menggunakan percabangan biasa tanpa fungsi lambda. Perhatikan contoh berikut:
 
@@ -245,7 +245,7 @@ lulusOrNot(nilaiFaisal)
 ```
 
 # Latihan Soal
-## Study Case
+## Study Case 1
 
 Ada urutan angka dari 1-500, buatlah fungsi untuk menentukan bilangan yang memiliki digit _n<sub>1</sub>_ yang tidak habis dibagi _n<sub>2</sub>_ dan habis dibagi _n<sub>3</sub>_
 
@@ -271,3 +271,28 @@ catatan: _n<sub>1</sub>_, _n<sub>2</sub>_,  dan _n<sub>3</sub>_ merupakan inputa
 81 189 387 
 3
 ```
+
+## Study Case 2
+
+Sebuah bioskop ingin mencetak tiket dengan sistem sederhana berdasarkan nama pelanggan, judul film, dan jumlah tiket yang dipesan. Buatlah sistem sederhana dengan prosedur python.
+
+**Kriteria**:
+
+**Input Format**: Berupa 3 kali inputan secara berurutan 
+
+**Sample Input**
+
+```
+Budi
+Rumah Melayang
+6
+```
+
+**Sample Output**
+
+```
+Nama pemesan : Budi
+Film yang dipilih : Rumah Melayang
+Jumlah tiket : 6
+```
+
