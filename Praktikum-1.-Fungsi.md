@@ -125,7 +125,7 @@ Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terb
 
 ## 2.4 Fungsi dengan Parameter Wajib dan/atau Opsional
 
-arameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
+Parameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
 
 ```python
 def dataDiri(nama, nim, email="Belum punya, masih pakai surat merpati", kebangsaan="Warga Bumi Datar"):
@@ -146,6 +146,30 @@ Pada kode di atas, `nama`, `nim` adalah parameter wajib, sedangkan `email`, dan 
 Parameter opsional boleh tidak diisi.
 Apabila parameter opsional diisi, maka wajib menuliskan nama parameter formal yang ingin diisi.
 Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah atau ditukar (namun, tidak antara parameter wajib).
+
+## 3. Prosedur Dalam Bahasa Python
+
+Dalam bahasa pemrograman Python, prosedur adalah fungsi tanpa nilai kembali (`return`) yang digunakan untuk menjalankan serangkaian instruksi tanpa mengembalikan hasil. Prosedur biasanya digunakan untuk mencetak output, mengubah data, atau menjalankan tugas tertentu dalam program. Prosedur dideklarasikan menggunakan kata kunci `def`, tetapi tidak menggunakan return untuk mengembalikan nilai.
+
+## 3.1 Prosedur Dengan Parameter
+
+```python
+def sapa_nama(nama):
+    print(f"Halo, {nama}! Selamat datang!")
+
+sapa_nama("Budi")  # Output: Halo, Budi! Selamat datang!
+```
+Fungsi `sapa_nama(nama)` menerima satu parameter nama dan mencetak pesan yang sesuai.
+
+## 3.2 Prosedur Tanpa Parameter
+
+```python
+def sapa():
+    print("Halo, Selamat Datang!")
+
+sapa()  # Output: Halo, Selamat Datang!
+```
+Fungsi sapa() hanya mencetak teks tanpa menerima parameter.
 
 # Latihan Soal
 ## Study Case
