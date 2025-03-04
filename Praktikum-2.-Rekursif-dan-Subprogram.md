@@ -8,7 +8,7 @@
 
 ## 1. Definisi Rekursif dan Subprogram
 
-**Apa Itu Rekursi?**
+*Apa Itu Rekursi?*
 ---
 Rekursi adalah teknik pemrograman di mana suatu fungsi memanggil dirinya sendiri untuk menyelesaikan masalah yang lebih kecil dari masalah awalnya. Rekursi sering digunakan dalam penyelesaian masalah yang bersifat hierarkis atau berulang, seperti perhitungan faktorial dan deret Fibonacci. 
 
@@ -16,7 +16,7 @@ Contoh konsep rekursi:
 - Matematika :  Faktorial dari n didefisinisikan sebagai 𝑛! = 𝑛 𝑋 (𝑛-1)!, di mana (𝑛 −1)!, Adalah pemanggilan fungsi yang sama dengan input yang lebih kecil 
 - Struktur Data: Pohon biner dapat diproses menggunakan rekursi karena setiap simpul (node) memiliki subpohon yang dapat diproses dengan cara yang sama. 
 
-Apa itu Subprogram? 
+*Apa itu Subprogram?* 
 --- 
 Subprogram adalah bagian dari program yang dapat dipanggil secara terpisah untuk menjalankan tugas tertentu. Subprogram membantu modularitas kode, memudahkan pemeliharaan, dan meningkatkan keterbacaan program. 
 
@@ -36,7 +36,9 @@ sapa("Ayu")
 Rekursi adalah teknik pemrograman di mana suatu fungsi memanggil dirinya sendiri untuk menyelesaikan tugas tertentu. Agar rekursi berjalan dengan benar, diperlukan kondisi yang menghentikan rekursi, yang disebut basis kasus.
 
 ## 2.1. Rekursi Langsung dan Tidak Langsung
-1. Rekursi Langsung
+
+**1. Rekursi Langsung**
+
 Rekursi langsung terjadi ketika sebuah fungsi memanggil dirinya sendiri secara langsung.  
 Contoh: 
 ```python
@@ -50,7 +52,7 @@ def hitung_mundur(n):
  
 hitung_mundur(5)
 ```
-```python
+```
 #Output
 5 
 4 
@@ -59,7 +61,8 @@ hitung_mundur(5)
 1 
 Selesai! 
 ```
-2. Rekursi Tidak Langsung
+**2. Rekursi Tidak Langsung**
+
 Rekursi tidak langsung terjadi ketika sebuah fungsi memanggil fungsi lain, dan fungsi lain tersebut kembali memanggil fungsi pertama. 
 Contoh: 
 ```python
@@ -75,7 +78,7 @@ def fungsi_B(n):
         fungsi_A(n - 1) 
 fungsi_A(4) 
 ```
-```python
+```
 #Output
 A memanggil B dengan n=4 
 B memanggil A dengan n=3 
@@ -83,9 +86,13 @@ A memanggil B dengan n=2
 B memanggil A dengan n=1 
 ```
 ## 2.2. Basis Kasus dan Rekursi Berhingga 
-1. Basis Kasus 
+
+**1. Basis Kasus**
+
 Basis kasus adalah kondisi yang menghentikan rekursi, sehingga fungsi tidak akan terus menerus memanggil dirinya sendiri tanpa akhir. Tanpa basis kasus, rekursi akan berjalan tak terbatas dan menyebabkan error (stack overflow).
-2. Rekursi Berhingga
+
+**2. Rekursi Berhingga**
+
 Rekursi harus memiliki batasan agar tidak berjalan tanpa henti. Pastikan ada kondisi yang memastikan setiap pemanggilan rekursif mendekati basis kasus. 
 
 Contoh rekursi tanpa basis kasus (akan menyebabkan error): 
@@ -103,11 +110,13 @@ Dengan memahami rekursi langsung, tidak langsung, basis kasus, dan rekursi berhi
 Python mendukung rekursi sebagai salah satu teknik pemrograman untuk menyelesaikan masalah secara bertahap dengan cara memanggil fungsi itu sendiri. Namun, rekursi harus digunakan dengan bijak agar tidak menyebabkan error atau inefisiensi. 
 
 ## 3.1. Contoh Sederhana Rekursi
+
 1. Faktorial dari n (ditulis sebagai n!) didefinisikan sebagai : 
 
 Dengan basis kasus: 
 
 ![image](https://github.com/user-attachments/assets/c0ff70df-f8ab-4b4a-99b1-d2ced7722b1d)
+
 Contoh
 ```python
 def faktorial(n): 
@@ -119,10 +128,13 @@ def faktorial(n):
 print(faktorial(5))  # Output: 120
 ```
 2. Deret Fibonacci dengan Rekursi
+
 Deret Fibonacci adalah urutan angka di mana setiap angka merupakan jumlah dari dua angka sebelumnya:
 
 Dengan Basis Kasus: 
+
 ![image](https://github.com/user-attachments/assets/b6121709-6edb-467a-88a8-dc5575eb0c7d)
+
 Contoh: 
 ```python
 def fibonacci(n): 
@@ -136,183 +148,170 @@ def fibonacci(n):
 print(fibonacci(6))  # Output: 8 
 ```
 ## 3.2. Perbandingan Rekursi dan Iterasi
+
 Beberapa masalah yang dapat diselesaikan dengan rekursi juga bisa diselesaikan dengan iterasi (pengulangan for atau while). 
 
-```python
-def sapa():
-    print("Halo, Selamat Datang!")
-
-sapa()  # Output: Halo, Selamat Datang!
-```
-Fungsi sapa() hanya mencetak teks tanpa menerima parameter.
-
-## 3.3. Prosedur Dengan Parameter Default (Opsional)
+**Faktorial dengan Iterasi**
 
 ```python
-def sapa_waktu(nama, waktu="Pagi"):
-    print(f"Selamat {waktu}, {nama}!")
-
-sapa_waktu("Siti")  # Output: Selamat Pagi, Siti!
-sapa_waktu("Rudi", "Malam")  # Output: Selamat Malam, Rudi!
+def faktorial_iteratif(n): 
+    hasil = 1 
+    for i in range(1, n + 1): 
+        hasil *= i 
+    return hasil 
+ 
+print(faktorial_iteratif(5))  # Output: 120 
 ```
-Jika parameter `waktu` tidak diisi, maka nilai default `"Pagi"` akan digunakan.
 
-## 3.4. Prosedur dengan Banyak Parameter (Variadic Function)
+**Fibonacci dengan Iterasi**
 
 ```python
-def cetak_nama(*nama):
-    for n in nama:
-        print(f"Halo, {n}!")
-
-cetak_nama("Andi", "Budi", "Cici")  
-# Output:
-# Halo, Andi!
-# Halo, Budi!
-# Halo, Cici!
+def fibonacci_iteratif(n): 
+    if n == 0: 
+        return 0 
+    elif n == 1: 
+        return 1 
+    a, b = 0, 1 
+    for _ in range(2, n + 1): 
+        a, b = b, a + b 
+    return b 
+ 
+print(fibonacci_iteratif(6))  # Output: 8
 ```
-`*args` memungkinkan fungsi menerima banyak parameter dalam satu kali pemanggilan.
 
-## 4. Fungsi Lambda
+## 4. Fungsi sebagai Subprogram
 
-Fungsi lambda adalah fungsi anonim (tanpa nama) dalam Python yang digunakan untuk mendefinisikan fungsi sederhana dalam satu baris. Lambda umumnya digunakan untuk operasi yang cepat dan sederhana tanpa harus membuat fungsi dengan `def`.
+## 4.1. Apa itu Subprogram?
+
+Subprogram adalah bagian dari kode yang memiliki tugas tertentu dan dapat dipanggil dari bagian lain dalam program. Subprogram membuat kode lebih modular, mudah dibaca, dan dapat digunakan kembali. 
+Di Python,  Subprogram dapat berbentuk fungsi yang didefinisikan dengan def.
+
+## 4.2. Menggunakan Fungsi sebagai Subprogram
+
+Fungsi dalam Python bisa digunakan sebagai subprogram untuk membagi kode menjadi bagianbagian yang lebih kecil dan lebih terorganisir. 
+
+**Contoh 1:  Fungsi sebagai Subprogram**
+```python
+#Input 
+def luas_persegi(sisi): 
+    return sisi * sisi  # Menghitung luas persegi 
+def cetak_hasil(sisi): 
+    luas = luas_persegi(sisi)  # Memanggil subprogram lain 
+    print(f"Luas persegi dengan sisi {sisi} adalah {luas}") 
+cetak_hasil(4) 
+```
+```
+Output
+Luas persegi dengan sisi 4 adalah 16
+```
+Pada contoh ini, luas_persegi() berfungsi sebagai subprogram yang dipanggil oleh cetak_hasil().
+
+## 4.3. Subprogram dengan Parameter dan Return Value
+
+Fungsi dapat menerima parameter sebagai input dan mengembalikan nilai output menggunakan return.
+
+**Contoh 2 : Subprogram dengan Parameter**
 
 ```python
-lambda argumen: ekspresi
-
-# lambda → Kata kunci untuk mendefinisikan fungsi lambda.
-# argumen → Input yang diterima oleh fungsi.
-# ekspresi → Operasi atau perhitungan yang akan dikembalikan sebagai output.
+#Input 
+def hitung_total(harga, jumlah): 
+    return harga * jumlah  # Mengembalikan total harga 
+def cetak_total(nama_barang, harga, jumlah): 
+    total = hitung_total(harga, jumlah)  # Memanggil fungsi lain 
+    print(f"Total harga {jumlah} {nama_barang} adalah Rp{total}") 
+cetak_total("Buku", 20000, 3)  
+```
+```
+Output
+Total harga 3 Buku adalah Rp60000 
 ```
 
-## 4.1. Lambda Dengan Argumen
+Di sini, hitung_total() berfungsi sebagai subprogram yang membantu cetak_total().
+
+## 4.4. Subprogram dalam Rekursi
+
+Subprogram juga bisa digunakan untuk membantu proses rekursi dengan memecah masalah ke dalam beberapa fungsi.
+
+**Contoh 3: Rekursi dengan Subprogram **
 
 ```python
-kuadrat = lambda x: x ** 2
-print(kuadrat(4))  # Output: 16
-
-tambah = lambda a, b: a + b
-print(tambah(3, 5))  # Output: 8
+#Input 
+def pangkat(a, b):  # Rekursi menghitung a^b 
+    if b == 0: 
+        return 1 
+    return a * pangkat(a, b - 1) 
+def cetak_pangkat(a, b): 
+    hasil = pangkat(a, b)  # Memanggil fungsi rekursif 
+    print(f"{a}^{b} = {hasil}") 
+cetak_pangkat(2, 3) 
 ```
-Lambda dengan satu atau lebih argumen seperti contoh diatas dapat digunakan dalam perhtungan matematika sederhana
-
-## 4.2. Lambda dengan Kondisional
-
-Dalam fungsi lambda, kita tidak hanya bisa menuliskan operasi matematika sebagai tubuh fungsinya. Kita juga dapat melakukan percabangan, walaupun formatnya sedikit berbeda dan tricky daripada menggunakan percabangan biasa tanpa fungsi lambda. Perhatikan contoh berikut:
-
-```python
-cek_genap = lambda x: "Genap" if x % 2 == 0 else "Ganjil"
-print(cek_genap(7))  # Output: Ganjil
 ```
-Fungsi lambda yang menggunakan `if-else` untuk menentukan apakah suatu angka `ganjil` atau `genap`. Jika angka habis dibagi 2, fungsi mengembalikan `"Genap"`, jika tidak, mengembalikan `"Ganjil"`.
-
-Syntax `elif` tidak di-support dalam fungsi `lambda`, namun kita bisa mengakalinya dengan menggunakan format berikut:
-
-```python
-var = lambda parameter : ekspresi_1 if kondisi_2 else (ekspresi_2 if kondisi_2 else ekspresi_3)
+Output
+2^3 = 8
 ```
-Karena syntax `elif` tidak ada, kita bisa mengakalinya dengan menggunakan syntax `else`. Pada saat masuk ke kondisi `else`, masukkan kondisi `if` untuk menggantikan kegunaan dari `elif`. Perhatikan contoh pengembangan kelulusan mahasiswa di bawah ini:
 
-```python
-lulusOrNot = lambda nilai : print("A") if nilai <= 100 and nilai > 80 else (print("B") if nilai <= 80 and nilai > 60 else print("C"))
+Pada contoh ini, pangkat() adalah fungsi rekursif yang dipanggil dalam cetak_pangkat().
 
-nilaiFaisal = 67
-lulusOrNot(nilaiFaisal)
-```
 
 # Latihan Soal
 ## Study Case 1
 
-Ada urutan angka dari 1-500, buatlah fungsi untuk menentukan bilangan yang memiliki digit _n<sub>1</sub>_ yang tidak habis dibagi _n<sub>2</sub>_ dan habis dibagi _n<sub>3</sub>_
+**Mencetak Bilangan Mundur**
 
-catatan: _n<sub>1</sub>_, _n<sub>2</sub>_,  dan _n<sub>3</sub>_ merupakan inputan user
+Gunakan rekursi untuk mencetak angka dari n ke 1.
 
-**Kriteria**:
-
-**Input Format**: Berupa 3 kali inputan secara berurutan 
-
-**Output Format**: Terdapat 2 output. Baris pertama menampilakan bilangan-bilangan yang sesuai dengan study case dengan dipisahkan tanda spasi " ". Baris kedua berisi banyak bilangan-bilangan yang muncul.
-
-**Sample Input**
-
-```
-8
-6
-9
-```
+catatan: 
+- Gunakan fungsi rekursif untuk menyelesaikan soal ini.
+- Pastikan ada kondisi dasar untuk menghentikan rekursi.
+- Parameter n adalah bilangan bulat positif.
 
 **Sample Output**
 
 ```
-81 189 387 
+5
+4
 3
+2
+1
 ```
 
 ## Study Case 2
 
-Sebuah bioskop ingin mencetak tiket dengan sistem sederhana berdasarkan nama pelanggan, judul film, dan jumlah tiket yang dipesan. Buatlah sistem sederhana dengan prosedur python.
+**Mencari Bilangan Terbesar dalam List dengan Rekursi**
 
-**Kriteria**:
+Buatlah fungsi rekursif yang mencari bilangan terbesar dalam sebuah list.
 
-**Input Format**: Berupa 3 kali inputan secara berurutan 
-
-**Sample Input**
-
-```
-Budi
-Rumah Melayang
-6
-```
+catatan: 
+- Gunakan rekursi untuk menemukan bilangan terbesar dalam list.
+- Pastikan ada kondisi dasar untuk menghentikan rekursi.
+- List berisi bilangan bulat positif.
 
 **Sample Output**
 
 ```
-Nama pemesan : Budi
-Film yang dipilih : Rumah Melayang
-Jumlah tiket : 6
+8
 ```
 
 ## Study Case 3
 
-Gunakan fungsi lambda untuk mengecek sebuah angka, pengecekan terdiri dari 3 tipe yaitu, positif, negatif dan nol.
+**Penyusunan Kata dari Kombinasi Huruf (Anagram)**
 
-**Kriteria**:
+Buatlah fungsi rekursif untuk menghasilkan semua kemungkinan anagram dari sebuah kata.
 
-**Input Format**: Inputan angka 
+catatan: 
+- Gunakan rekursi untuk menyusun semua kemungkinan anagram dari sebuah kata.
+- Pastikan ada kondisi dasar untuk menghentikan rekursi.
+- Kata yang diberikan hanya terdiri dari huruf unik.
 
-**Sample Input 1**
-
-```
-3
-```
-
-**Sample Output 1**
+**Sample Output**
 
 ```
-Positif
-```
-
-**Sample Input 2**
-
-```
--9
-```
-
-**Sample Output 2**
-
-```
-Positif
-```
-
-**Sample Input 3**
-
-```
-0
-```
-
-**Sample Output 3**
-
-```
-Nol
+abc
+acb
+bac
+bca
+cab
+cba
 ```
 
 
