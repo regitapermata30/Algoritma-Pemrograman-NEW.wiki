@@ -8,7 +8,7 @@
 
 ## 1. Definisi Rekursif dan Subprogram
 
-*Apa Itu Rekursi?*
+**Apa Itu Rekursi?**
 ---
 Rekursi adalah teknik pemrograman di mana suatu fungsi memanggil dirinya sendiri untuk menyelesaikan masalah yang lebih kecil dari masalah awalnya. Rekursi sering digunakan dalam penyelesaian masalah yang bersifat hierarkis atau berulang, seperti perhitungan faktorial dan deret Fibonacci. 
 
