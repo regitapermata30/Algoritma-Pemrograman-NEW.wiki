@@ -8,7 +8,7 @@
 
 ## 1. Definisi Rekursif dan Subprogram
 
-Apa Itu Rekursi?
+*Apa Itu Rekursi?*
 ---
 Rekursi adalah teknik pemrograman di mana suatu fungsi memanggil dirinya sendiri untuk menyelesaikan masalah yang lebih kecil dari masalah awalnya. Rekursi sering digunakan dalam penyelesaian masalah yang bersifat hierarkis atau berulang, seperti perhitungan faktorial dan deret Fibonacci. 
 
@@ -27,155 +27,116 @@ Dalam Python, subprogram dapat berupa:
 Contoh Subprogram dalam python: 
 ```python
 def sapa(nama):   
-print(f"Halo, {nama}!")   
+    print(f"Halo, {nama}!")   
 sapa("Ayu")
-
-## 2. Fungsi dalam  bahasa Python
-
-Dalam Pyhton, fungsi dituliskan dengan statement `def`. Fungsi dapat ditulis serta dipanggil dalam format berikut:
-
-```python
-# Format pendefinisian fungsi
-def nama_fungsi(parameterFormal1, parameterFormalN):
-    # function body / process
-    # function body / process
-    # function body / process
-    return returned_variable  # opsional, sesuai kebutuhan
-
-# Format pemanggilan fungsi
-var = nama_fungsi(parameterAktual1, parameterAktualN)  # jika ada return
-nama_fungsi(parameterAktual1, parameterAktual)  # jika fungsi tidak mengembalikan nilai
 ```
 
-Pada format di atas, dapat disimpulkan bahwa aturan dalam pendefinisian fungsi adalah sebagai berikut:
+## 2. Konsep Rekursi
 
-1. Gunakan statement `def` untuk mendefinisikan fungsi, diikuti dengan nama fungsi.
-2. Setelah nama fungsi, tuliskan daftar nama parameter formal (nama variabel sebagai input fungsi) di dalam tanda kurung. Kemudian, diakhiri dengan tanda titik dua (:).
-3. Badan fungsi (_function body_) adalah kode program untuk melakukan proses di dalam fungsi. Function body wajib terindentasi.
-4. Pengembalian nilai (menggunakan statement `return`) dilakukan secara opsional (sesuaikan dengan proses apa yang ingin dilakukan). Statement return tidak selalu berada di akhir fungsi, namun perlu diingat bahwa fungsi akan langsung berhenti ketika mencapai syntax tersebut. Gunakan sesuai kebutuhan.
+Rekursi adalah teknik pemrograman di mana suatu fungsi memanggil dirinya sendiri untuk menyelesaikan tugas tertentu. Agar rekursi berjalan dengan benar, diperlukan kondisi yang menghentikan rekursi, yang disebut basis kasus.
 
-Sedangkan, aturan dalam pemanggilan fungsi adalah sebagai berikut:
-
-1. Pemanggilan fungsi dilakukan dengan menuliskan nama fungsi (tanpa `def`), kemudian menuliskan daftar parameter aktual (nilai / variabel dari luar fungsi yang ingin di-passing ke fungsi).
-2. Jika fungsi mengembalikan nilai, panggil fungsi untuk disimpan dalam variabel.
-3. Jika fungsi tidak mengembalikan nilai, panggil fungsi tanpa disimpan dalam variabel.
-
-Subbab-subbab selanjutnya menjelaskan jenis-jenis fungsi dalam Python.
-
-## 2.1. Fungsi Dengan Pengembalian Nilai
-
-Fungsi disebut sebagai fungsi dengan pengembalian nilai jika menggunakan kata kunci `return` untuk mengembalikan hasil dari suatu operasi. Berikut contohnya:
-
+## 2.1. Rekursi Langsung dan Tidak Langsung
+1. Rekursi Langsung
+Rekursi langsung terjadi ketika sebuah fungsi memanggil dirinya sendiri secara langsung.  
+Contoh: 
 ```python
-# Fungsi untuk menghitung luas segitiga, jika diketahui panjang alas dan tingginya.
-def luasSegitiga(alas, tinggi):
-	result = 0.5*alas*tinggi
-	return result
+#input
+def hitung_mundur(n): 
+    if n <= 0:  # Basis kasus 
+        print("Selesai!") 
+    else: 
+        print(n) 
+        hitung_mundur(n - 1)   
+ 
+hitung_mundur(5)
 ```
-Pada fungsi tersebut, `result` memiliki arti bahwa fungsi `luasSegitiga` mengembalikan nilai dari variabel `result` ke program utama. Sehingga ketika memanggil fungsi tersebut, nilai dari variabel `result` perlu disimpan di dalam variabel di program utama seperti berikut:
-
 ```python
-def luasSegitiga(alas, tinggi):
-	result = 0.5*alas*tinggi
-	return result
-
-hasilLuas = luasSegitiga(10, 10)
-print(f"Luas Segitiga: {hasilLuas}")
+#Output
+5 
+4 
+3 
+2 
+1 
+Selesai! 
 ```
-
-## 2.2. Fungsi Tanpa Pengembalian nilai
-
-Fungsi tanpa pengembalian nilai adalah fungsi yang tidak memiliki `return` didalam body. Perhatikan conth beriku:
-
+2. Rekursi Tidak Langsung
+Rekursi tidak langsung terjadi ketika sebuah fungsi memanggil fungsi lain, dan fungsi lain tersebut kembali memanggil fungsi pertama. 
+Contoh: 
 ```python
-def kategori_usia(umur):
-    print(f"Usia Anda: {umur} tahun")
-
-    # Menentukan kategori usia
-    if umur < 0:
-        print("Usia tidak valid!")
-    elif 0 <= umur <= 5:
-        print("Anda masih balita.")
-        print("Jangan lupa banyak bermain dan belajar!")
-    elif 6 <= umur <= 12:
-        print("Anda masih anak-anak.")
-        print("Tetap semangat belajar di sekolah!, jangan main aja")
-    elif 13 <= umur <= 17:
-        print("Anda seorang remaja.")
-        print("Saatnya mengeksplorasi banyak hal baru.")
-    elif 18 <= umur <= 25:
-        print("Anda seorang dewasa muda.")
-        print("Mulai bangun masa depan dan kembangkan keterampilan.")
-    elif 26 <= umur <= 45:
-        print("Anda seorang dewasa.")
-        print("Fokus pada karier dan kehidupan keluarga.")
-    elif 46 <= umur <= 60:
-        print("Anda seorang paruh baya.")
-        print("Perbanyak berdoa kepada tuhan yaa!")
-    else:
-        print("Anda seorang lansia.")
-        print("Nikmati hidup dengan tenang dan sehat.")
-
-    print("Terima kasih telah menggunakan layanan kami!\n")  
-
+#Input
+def fungsi_A(n): 
+    if n > 0: 
+        print(f"A memanggil B dengan n={n}") 
+        fungsi_B(n - 1) 
+ 
+def fungsi_B(n): 
+    if n > 0: 
+        print(f"B memanggil A dengan n={n}") 
+        fungsi_A(n - 1) 
+fungsi_A(4) 
 ```
-Perhatikan bahwa pada kode di atas, fungsi tidak mengembalikan nilai. Maka dari itu, tidak perlu disimpan dalam variabel. Namun, jika tetap memaksakan untuk menyimpannya ke variabel. Maka output yang ditampilkan akan ada dua, yaitu output dari fungsi itu sendiri dan `None`. Output `None` muncul karena fungsi tanpa pengembalian nilai sebenarnya masih mengembalikan nilai. Namun karena tidak ada nilai yang dikembalikan, maka fungsi tersebut mengembalikan nilai None (yangmana artinya adalah 'tidak ada').
-
-## 2.3. Fungsi dengan Parameter dan Tanpa Parameter
-
-Fungis dengan parameter adalah fungsi yang memiliki satau atau lebih paramter sebagai input dari fungsi tersebut (seperti beberapa contoh diatas). Namnu tidak semua fungsi memiliki parameter, ada saat dimana fungsi tidak perlu memiliki paramter yang disebut fungsitanpa parameter, berikut contohnya:
-
 ```python
-def menuWarungWakJo():
-    print("=======================")
-    print("   Menu Warung Wak Jo  ")
-    print("=======================")
-    print("1. Kopi Hitam - Bikin Melek!")
-    print("2. Es Kopi Susu - Bikin Adem!")
-    print("3. Teh Manis - Bikin Senyum!")
-    print("4. Roti Bakar - Temannya Ngopi!")
+#Output
+A memanggil B dengan n=4 
+B memanggil A dengan n=3 
+A memanggil B dengan n=2 
+B memanggil A dengan n=1 
 ```
-Fungsi di atas menggunakan fungsi tanpa pengembalian nilai. Fungsi tidaklah terbatas hanya di situ, fungsi tanpa parameter juga bisa mengembalikan nilai.
+## 2.2. Basis Kasus dan Rekursi Berhingga 
+1. Basis Kasus 
+Basis kasus adalah kondisi yang menghentikan rekursi, sehingga fungsi tidak akan terus menerus memanggil dirinya sendiri tanpa akhir. Tanpa basis kasus, rekursi akan berjalan tak terbatas dan menyebabkan error (stack overflow).
+2. Rekursi Berhingga
+Rekursi harus memiliki batasan agar tidak berjalan tanpa henti. Pastikan ada kondisi yang memastikan setiap pemanggilan rekursif mendekati basis kasus. 
 
-## 2.4. Fungsi dengan Parameter Wajib dan/atau Opsional
-
-Parameter wajib adalah parameter yang harus diberikan nilai saat fungsi dipanggil dalam program utama. Sedangkan parameter opsional adalah parameter yang boleh tidak diisi, asalkan sudah memiliki nilai default saat fungsi didefinisikan. Jika parameter opsional tidak diberikan nilai saat pemanggilan fungsi, maka secara otomatis nilai default yang akan digunakan, perhatikan contoh program dibawah:
-
+Contoh rekursi tanpa basis kasus (akan menyebabkan error): 
 ```python
-def dataDiri(nama, nim, email="Belum punya, masih pakai surat merpati", kebangsaan="Warga Bumi Datar"):
-    print("Data Diri Mahasiswa")
-    print(f"Nama       : {nama}")
-    print(f"NIM        : {nim}")
-    print(f"Email      : {email}")
-    print(f"Kebangsaan : {kebangsaan}")
-    print()
-
-# Pemanggilan fungsi dengan berbagai variasi
-dataDiri("Ujang Saputra", 12345678) # boleh tidak diisi
-dataDiri("Siti Aminah", 87654321, email="sitiaminah@mail.com") # boleh diisi
-dataDiri("Budi Santoso", 11223344, kebangsaan="Indonesia", email="budi.santoso@kampus.ac.id") # posisinya boleh diubah
+def tanpa_henti(n): 
+    print(n) 
+tanpa_henti(n + 1)  # Tidak ada basis kasus 
+# tanpa_henti(1)  # Jangan dijalankan, ini akan menyebabkan error! 
 ```
-Pada kode di atas, `nama`, `nim` adalah parameter wajib, sedangkan `email`, dan `kebangsaan` adalah parameter opsional. Perhatikan bahwa:
+Program di atas akan terus berjalan tanpa henti dan akhirnya mengalami error karena kehabisan memori. 
+Dengan memahami rekursi langsung, tidak langsung, basis kasus, dan rekursi berhingga, kita bisa menggunakannya dengan lebih aman dan efisien dalam menyelesaikan masalah.
 
-Parameter opsional boleh tidak diisi.
-Apabila parameter opsional diisi, maka wajib menuliskan nama parameter formal yang ingin diisi.
-Ketika fungsi dipanggil, urutan posisi antar parameter opsional boleh diubah atau ditukar (namun, tidak antara parameter wajib).
+## 3. Rekursi Dalam Bahasa Python
 
-## 3. Prosedur Dalam Bahasa Python
+Python mendukung rekursi sebagai salah satu teknik pemrograman untuk menyelesaikan masalah secara bertahap dengan cara memanggil fungsi itu sendiri. Namun, rekursi harus digunakan dengan bijak agar tidak menyebabkan error atau inefisiensi. 
 
-Dalam bahasa pemrograman Python, prosedur adalah fungsi tanpa nilai kembali (`return`) yang digunakan untuk menjalankan serangkaian instruksi tanpa mengembalikan hasil. Prosedur biasanya digunakan untuk mencetak output, mengubah data, atau menjalankan tugas tertentu dalam program. Prosedur dideklarasikan menggunakan kata kunci `def`, tetapi tidak menggunakan return untuk mengembalikan nilai.
+## 3.1. Contoh Sederhana Rekursi
+1. Faktorial dari n (ditulis sebagai n!) didefinisikan sebagai : 
 
-## 3.1. Prosedur Dengan Parameter
+Dengan basis kasus: 
 
+![image](https://github.com/user-attachments/assets/c0ff70df-f8ab-4b4a-99b1-d2ced7722b1d)
+Contoh
 ```python
-def sapa_nama(nama):
-    print(f"Halo, {nama}! Selamat datang!")
-
-sapa_nama("Budi")  # Output: Halo, Budi! Selamat datang!
+def faktorial(n): 
+    if n == 0:  # Basis kasus 
+        return 1 
+    else: 
+        return n * faktorial(n - 1)  # Pemanggilan rekursif 
+ 
+print(faktorial(5))  # Output: 120
 ```
-Fungsi `sapa_nama(nama)` menerima satu parameter nama dan mencetak pesan yang sesuai.
+2. Deret Fibonacci dengan Rekursi
+Deret Fibonacci adalah urutan angka di mana setiap angka merupakan jumlah dari dua angka sebelumnya:
 
-## 3.2. Prosedur Tanpa Parameter
+Dengan Basis Kasus: 
+![image](https://github.com/user-attachments/assets/b6121709-6edb-467a-88a8-dc5575eb0c7d)
+Contoh: 
+```python
+def fibonacci(n): 
+    if n == 0: 
+        return 0 
+    elif n == 1: 
+        return 1 
+    else: 
+        return fibonacci(n - 1) + fibonacci(n - 2)  # Pemanggilan rekursif 
+ 
+print(fibonacci(6))  # Output: 8 
+```
+## 3.2. Perbandingan Rekursi dan Iterasi
+Beberapa masalah yang dapat diselesaikan dengan rekursi juga bisa diselesaikan dengan iterasi (pengulangan for atau while). 
 
 ```python
 def sapa():
