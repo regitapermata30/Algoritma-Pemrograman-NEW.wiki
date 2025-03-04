@@ -6,7 +6,7 @@
 4. Fungsi sebagai subprogram 
 5. Latihan dan Studi Kasus  
 
-## 1. Definisi Rekursif da Subprogram
+## 1. Definisi Rekursif dan Subprogram
 
 Apa Itu Rekursi?
 ---
@@ -24,7 +24,11 @@ Dalam Python, subprogram dapat berupa:
 - Fungsi: Didefinisikan dengan def dan bisa dipanggil berulang kali.  
 - Prosedur: Fungsi yang tidak mengembalikan nilai (dapat disebut "fungsi tanpa return"). 
 
-Contoh konsep rekursi: 
+Contoh Subprogram dalam python: 
+```python
+def sapa(nama):   
+print(f"Halo, {nama}!")   
+sapa("Ayu")
 
 ## 2. Fungsi dalam  bahasa Python
 
