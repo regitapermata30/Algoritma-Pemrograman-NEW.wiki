@@ -111,13 +111,13 @@ Python mendukung rekursi sebagai salah satu teknik pemrograman untuk menyelesaik
 
 ## 3.1. Contoh Sederhana Rekursi
 
-1. Faktorial dari n (ditulis sebagai n!) didefinisikan sebagai : 
+**1. Faktorial dari n (ditulis sebagai n!) didefinisikan sebagai :** 
 
 Dengan basis kasus: 
 
 ![image](https://github.com/user-attachments/assets/c0ff70df-f8ab-4b4a-99b1-d2ced7722b1d)
 
-Contoh
+Contoh:
 ```python
 def faktorial(n): 
     if n == 0:  # Basis kasus 
@@ -127,7 +127,10 @@ def faktorial(n):
  
 print(faktorial(5))  # Output: 120
 ```
-2. Deret Fibonacci dengan Rekursi
+
+Fungsi faktorial_iteratif(n) digunakan untuk menghitung faktorial dari bilangan n secara iteratif. Faktorial dari n, yang ditulis sebagai n!, didefinisikan sebagai hasil perkalian semua bilangan dari 1 hingga n. Dalam fungsi ini, variabel hasil diinisialisasi dengan nilai 1, kemudian perulangan for digunakan untuk mengalikan hasil dengan setiap bilangan dari 1 hingga n. Setelah perulangan selesai, nilai hasil dikembalikan sebagai output. Sebagai contoh, jika kita memanggil faktorial_iteratif(5), maka hasilnya adalah 5! = 5 × 4 × 3 × 2 × 1 = 120. Pendekatan iteratif ini lebih efisien dibandingkan dengan rekursi dalam hal penggunaan memori karena tidak memerlukan pemanggilan fungsi berulang kali.
+
+**2. Deret Fibonacci dengan Rekursi**
 
 Deret Fibonacci adalah urutan angka di mana setiap angka merupakan jumlah dari dua angka sebelumnya:
 
@@ -147,6 +150,9 @@ def fibonacci(n):
  
 print(fibonacci(6))  # Output: 8 
 ```
+
+Fungsi fibonacci_iteratif(n) digunakan untuk menghitung bilangan Fibonacci ke-n secara iteratif. Deret Fibonacci didefinisikan dengan F(0) = 0, F(1) = 1, dan untuk n ≥ 2, berlaku rumus F(n) = F(n-1) + F(n-2). Jika n adalah 0 atau 1, fungsi langsung mengembalikan nilai tersebut. Untuk n ≥ 2, dua variabel a dan b digunakan untuk menyimpan dua bilangan Fibonacci sebelumnya, yang diperbarui dalam perulangan for hingga mencapai n. Sebagai contoh, jika kita memanggil fibonacci_iteratif(6), hasilnya adalah 8, karena urutan Fibonacci hingga n = 6 adalah 0, 1, 1, 2, 3, 5, 8. Pendekatan iteratif ini lebih efisien dibandingkan dengan rekursi karena tidak menyebabkan tumpukan pemanggilan fungsi yang berlebihan.
+
 ## 3.2. Perbandingan Rekursi dan Iterasi
 
 Beberapa masalah yang dapat diselesaikan dengan rekursi juga bisa diselesaikan dengan iterasi (pengulangan for atau while). 
@@ -232,7 +238,7 @@ Di sini, hitung_total() berfungsi sebagai subprogram yang membantu cetak_total()
 
 Subprogram juga bisa digunakan untuk membantu proses rekursi dengan memecah masalah ke dalam beberapa fungsi.
 
-**Contoh 3: Rekursi dengan Subprogram **
+**Contoh 3: Rekursi dengan Subprogram**
 
 ```python
 #Input 
