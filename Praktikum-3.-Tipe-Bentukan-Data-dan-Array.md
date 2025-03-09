@@ -161,7 +161,7 @@ Dictionary | Mutable  ✅ | ❌ (Tidak, akses dengan key) | ❌ (Tidak) | ❌ (T
 Set | Mutable  ✅ | ❌ (Tidak) | ❌ (Tidak) | ❌ (Tidak, elemen harus unik) | Kumpulan elemen unik | Operasi himpunan cepat, otomatis menghapus duplikasi | Tidak bisa indexing dan slicing
 Array (NumPy) | Mutable ✅ | ✅ (Ya) | ✅ (Ya) | ✅ (Ya) | Seperti list tetapi lebih efisien | Performa tinggi untuk perhitungan numerik | Harus mengimpor NumPy terlebih dahulu
 ---
-## **3. Studi Kasus (Soal Cerita)**
+## **3. Latihan Studi Kasus**
 1. **Data Mahasiswa**: Budi adalah seorang mahasiswa yang ingin menyimpan data teman-temannya dalam bentuk dictionary. Dia ingin menambahkan nama, umur, dan jurusan teman-temannya, serta mengupdate data jika ada perubahan.
 2. **Pengolahan Nilai Siswa**: Seorang guru memiliki daftar nilai siswa dalam list. Guru tersebut ingin mencari nilai rata-rata, nilai tertinggi, dan urutan nilai dari terkecil ke terbesar.
 3. **Analisis Suhu Harian**: Sebuah stasiun cuaca mencatat suhu harian selama sebulan menggunakan array NumPy. Mereka ingin mengetahui suhu rata-rata, suhu tertinggi, dan tren suhu dalam beberapa hari terakhir.
