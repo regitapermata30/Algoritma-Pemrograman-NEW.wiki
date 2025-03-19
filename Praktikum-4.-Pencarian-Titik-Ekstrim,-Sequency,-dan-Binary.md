@@ -72,10 +72,12 @@ print("Indeks Minimum:", np.unravel_index(np.argmin(data), data.shape))
 ### **Definisi**
 Sequential search adalah metode pencarian yang dilakukan dengan memeriksa elemen satu per satu secara berurutan hingga ditemukan elemen yang sesuai atau hingga semua elemen telah diperiksa.
 
+![hippo](https://miro.medium.com/v2/resize:fit:810/1*mSRDuXonYS3-hjPQe0RAVQ.gif)
 ### **Konsep**
 - Mulai dari elemen pertama, periksa setiap elemen satu per satu.  
 - Jika elemen yang diperiksa sama dengan elemen yang dicari, pencarian selesai.  
 - Jika sudah mencapai akhir data tanpa menemukan elemen tersebut, berarti elemen tidak ada di dalam data.  
+
 
 ### **Kelebihan dan Kekurangan**
 ✅ Cocok untuk data yang **tidak terurut**.  
@@ -109,6 +111,8 @@ Data 30 ditemukan di indeks 2
 ## **3. Binary Search (Pencarian Biner)**
 ### **Definisi**
 Binary search adalah metode pencarian yang lebih efisien dengan prinsip **membagi data menjadi dua bagian** pada setiap langkah pencarian. Metode ini hanya bisa digunakan pada **data yang sudah terurut**.
+
+![hippo](https://codepumpkin.com/wp-content/uploads/2017/10/binary-search.gif)
 
 ### **Konsep**
 - Tentukan batas awal (kiri) dan akhir (kanan).  
