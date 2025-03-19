@@ -1,108 +1,247 @@
-# Praktikum: Titik Ekstrem, Sequence, dan Binary dalam Python
-
-Repositori ini berisi materi dan kode praktikum terkait Titik Ekstrem, Sequence, dan Binary dalam Python untuk mahasiswa Sains Data.
-
-## 1. Titik Ekstrem dalam Python
-### 1.1 Konsep
-Titik ekstrem adalah titik di mana suatu fungsi mencapai nilai maksimum atau minimum dalam domain tertentu. Titik maksimum adalah titik di mana fungsi memiliki nilai terbesar dibandingkan titik-titik di sekitarnya, sedangkan titik minimum adalah titik di mana fungsi memiliki nilai terkecil dibandingkan titik-titik di sekitarnya.
-
-Dalam analisis data, titik ekstrem sering digunakan untuk:
-- Menentukan puncak atau lembah dalam grafik data.
-- Mengidentifikasi perubahan tren dalam dataset.
-- Menemukan nilai optimal dalam pemodelan matematis.
-
-### 1.2 Implementasi dengan NumPy dan SciPy
-```python
-import numpy as np
-from scipy.optimize import minimize
-
-# Fungsi contoh f(x) = x^2 - 4x + 4
-def f(x):
-    return x**2 - 4*x + 4
-
-# Mencari titik minimum
-result = minimize(f, x0=0)  # x0 adalah tebakan awal
-print(f"Titik minimum: x = {result.x[0]}, f(x) = {result.fun}")
-```
-#### Penjelasan:
-- `import numpy as np` dan `from scipy.optimize import minimize` digunakan untuk mengimpor pustaka yang diperlukan.
-- Fungsi `f(x)` mendefinisikan fungsi kuadrat.
-- `minimize(f, x0=0)` mencari nilai minimum fungsi dengan tebakan awal `x0=0` menggunakan metode optimasi.
-- `result.x[0]` menyimpan nilai x saat fungsi mencapai minimum.
-- `result.fun` menyimpan nilai fungsi pada titik minimum.
-
-## 2. Sequence dalam Python
-### 2.1 Konsep
-Sequence adalah struktur data yang menyimpan kumpulan elemen dalam urutan tertentu. Python memiliki beberapa tipe sequence utama:
-- **List**: Struktur data yang dapat diubah (mutable) dan dapat menyimpan berbagai tipe data.
-- **Tuple**: Mirip dengan list tetapi bersifat immutable (tidak dapat diubah setelah dideklarasikan).
-- **Range**: Digunakan untuk menghasilkan urutan angka secara efisien.
-- **String**: Sekumpulan karakter yang diindeks seperti sequence lainnya.
-
-Sequence sering digunakan dalam pemrograman untuk menyimpan dan memproses data dalam bentuk daftar atau urutan elemen yang memiliki keteraturan.
-
-### 2.2 Contoh Implementasi
-```python
-# List
-my_list = [1, 2, 3, 4, 5]
-print(my_list[2])  # Mengakses elemen ke-3
-
-# Tuple
-my_tuple = (10, 20, 30)
-print(my_tuple[1])
-
-# String
-my_string = "Python"
-print(my_string[:3])  # Mengambil substring "Pyt"
-```
-#### Penjelasan:
-- `my_list = [1, 2, 3, 4, 5]` adalah list yang menyimpan beberapa angka yang dapat diubah atau dimanipulasi.
-- `print(my_list[2])` mengakses elemen indeks ke-2 (nilai 3).
-- `my_tuple = (10, 20, 30)` adalah tuple yang bersifat immutable, tidak dapat dimodifikasi setelah dibuat.
-- `print(my_tuple[1])` mengakses elemen indeks ke-1 (nilai 20).
-- `my_string = "Python"` adalah string yang merupakan sequence karakter.
-- `print(my_string[:3])` mengambil substring dari indeks 0 hingga 2 (hasil: "Pyt").
-
-## 3. Binary dalam Python
-### 3.1 Konsep
-Bilangan biner adalah sistem bilangan yang hanya menggunakan dua angka, yaitu 0 dan 1. Dalam Python, bilangan biner direpresentasikan dengan prefix `0b`. Python juga menyediakan operasi bitwise yang memungkinkan manipulasi langsung terhadap bit-bit dalam representasi biner angka.
-
-Operasi bitwise meliputi:
-- **AND (`&`)**: Menghasilkan 1 jika kedua bit bernilai 1, selain itu 0.
-- **OR (`|`)**: Menghasilkan 1 jika salah satu atau kedua bit bernilai 1.
-- **XOR (`^`)**: Menghasilkan 1 jika hanya salah satu bit yang bernilai 1.
-- **Left Shift (`<<`)**: Menggeser bit ke kiri, mengalikan angka dengan 2.
-- **Right Shift (`>>`)**: Menggeser bit ke kanan, membagi angka dengan 2.
-
-### 3.2 Contoh Implementasi
-```python
-# Representasi biner
-num = 10
-print(bin(num))  # Output: 0b1010
-
-# Operasi bitwise
-print(10 & 4)  # AND
-print(10 | 4)  # OR
-print(10 ^ 4)  # XOR
-print(10 << 1) # Left shift
-print(10 >> 1) # Right shift
-```
-#### Penjelasan:
-- `bin(num)` mengonversi angka desimal ke biner.
-- `10 & 4` (AND): 1010 & 0100 = 0000 (hasil: 0), karena tidak ada bit yang bernilai 1 pada posisi yang sama.
-- `10 | 4` (OR): 1010 | 0100 = 1110 (hasil: 14), karena salah satu bit memiliki nilai 1.
-- `10 ^ 4` (XOR): 1010 ^ 0100 = 1110 (hasil: 14), karena hanya salah satu bit yang bernilai 1.
-- `10 << 1` (left shift): Geser bit ke kiri satu posisi, hasilnya 10100 (20 dalam desimal).
-- `10 >> 1` (right shift): Geser bit ke kanan satu posisi, hasilnya 0101 (5 dalam desimal).
-
-## 4. Petunjuk Praktikum
-### 4.1 Langkah-Langkah
-1. Jalankan kode di atas pada Jupyter Notebook atau Python interpreter.
-2. Modifikasi kode untuk memahami konsep lebih lanjut.
-3. Terapkan titik ekstrem dalam analisis dataset nyata.
-4. Gunakan sequence untuk menyimpan dan mengelola data dengan lebih efektif.
-5. Gunakan operasi biner untuk manipulasi data tingkat rendah dalam proyek yang memerlukan efisiensi tinggi.
+**Pencarian Nilai Ekstrem**, **Sequential Search**, dan **Binary Search**.
 
 ---
 
-**Silakan fork dan eksplorasi lebih lanjut!**
+## **1. Pencarian Nilai Ekstrem (Extreme Value Search)**
+### **Definisi**
+Pencarian nilai ekstrem adalah proses untuk menemukan elemen dengan nilai terbesar (maksimum) atau terkecil (minimum) dalam suatu kumpulan data.
+
+### **Konsep**
+- **Nilai maksimum** adalah elemen terbesar di antara semua elemen dalam data.  
+- **Nilai minimum** adalah elemen terkecil di antara semua elemen dalam data.  
+
+### **Cara Kerja**
+- Bandingkan setiap elemen dengan nilai maksimum/minimum sementara.  
+- Jika elemen yang diperiksa lebih besar dari nilai maksimum sementara, perbarui nilai maksimum.  
+- Jika elemen yang diperiksa lebih kecil dari nilai minimum sementara, perbarui nilai minimum.  
+
+### 🔹 Metode Iterasi Manual (Dasar)
+```python
+def find_extreme(data):
+    maksimum = data[0]
+    minimum = data[0]
+
+    for nilai in data:
+        if nilai > maksimum:
+            maksimum = nilai
+        if nilai < minimum:
+            minimum = nilai
+
+    return maksimum, minimum
+
+data = [34, 12, 89, 23, 67, 34]
+maks, mins = find_extreme(data)
+
+print(f"Nilai Maksimum: {maks}")
+print(f"Nilai Minimum: {mins}")
+```
+
+---
+
+### 🔹 Menggunakan `max()` dan `min()` (Cara Praktis)
+```python
+data = [15, 42, 8, 99, 23]
+
+print("Nilai Maksimum:", max(data))
+print("Nilai Minimum:", min(data))
+```
+
+---
+
+### 🔹 Pencarian Nilai Ekstrem pada Array Multidimensi (Numpy)
+```python
+import numpy as np
+
+data = np.array([
+    [4, 9, 2],
+    [6, 1, 8],
+    [5, 3, 7]
+])
+
+print("Nilai Maksimum:", np.max(data))
+print("Nilai Minimum:", np.min(data))
+
+# Posisi indeks nilai ekstrem
+print("Indeks Maksimum:", np.unravel_index(np.argmax(data), data.shape))
+print("Indeks Minimum:", np.unravel_index(np.argmin(data), data.shape))
+```
+
+---
+
+## **2. Sequential Search (Pencarian Berurutan)**
+### **Definisi**
+Sequential search adalah metode pencarian yang dilakukan dengan memeriksa elemen satu per satu secara berurutan hingga ditemukan elemen yang sesuai atau hingga semua elemen telah diperiksa.
+
+### **Konsep**
+- Mulai dari elemen pertama, periksa setiap elemen satu per satu.  
+- Jika elemen yang diperiksa sama dengan elemen yang dicari, pencarian selesai.  
+- Jika sudah mencapai akhir data tanpa menemukan elemen tersebut, berarti elemen tidak ada di dalam data.  
+
+### **Kelebihan dan Kekurangan**
+✅ Cocok untuk data yang **tidak terurut**.  
+✅ Sederhana dan mudah dipahami.  
+❌ Kurang efisien untuk data besar karena harus memeriksa semua elemen.  
+
+### 🔹 Contoh Implementasi:
+```python
+def sequential_search(data, target):
+    for i in range(len(data)):
+        if data[i] == target:
+            return i  # Indeks ditemukan
+    return -1  # Jika tidak ditemukan
+
+data = [10, 25, 30, 45, 50]
+target = 30
+
+hasil = sequential_search(data, target)
+if hasil != -1:
+    print(f"Data {target} ditemukan di indeks {hasil}")
+else:
+    print(f"Data {target} tidak ditemukan")
+```
+
+**Output:**  
+```
+Data 30 ditemukan di indeks 2
+```
+---
+
+## **3. Binary Search (Pencarian Biner)**
+### **Definisi**
+Binary search adalah metode pencarian yang lebih efisien dengan prinsip **membagi data menjadi dua bagian** pada setiap langkah pencarian. Metode ini hanya bisa digunakan pada **data yang sudah terurut**.
+
+### **Konsep**
+- Tentukan batas awal (kiri) dan akhir (kanan).  
+- Temukan elemen tengah.  
+- Bandingkan elemen tengah dengan target:  
+  - Jika nilai tengah = target → Data ditemukan.  
+  - Jika target < nilai tengah → Pencarian berlanjut di bagian kiri.  
+  - Jika target > nilai tengah → Pencarian berlanjut di bagian kanan.  
+- Ulangi hingga data ditemukan atau batas pencarian habis.  
+
+### **Kelebihan dan Kekurangan**
+✅ **Jauh lebih cepat** dibanding sequential search pada dataset besar.  
+✅ Efektif untuk dataset yang **sudah terurut**.  
+❌ Hanya berfungsi jika data dalam keadaan **terurut**.  
+
+
+## 📌 **Studi Kasus**
+Misalkan kita memiliki data berikut:
+
+```
+Data: [3, 8, 15, 20, 27, 35, 42] 
+```
+
+Kita akan mencari angka **27** menggunakan metode **Binary Search**.
+
+---
+
+## 🔎 **Langkah-Langkah Perhitungan Manual Binary Search**  
+
+### 🟠 **Langkah 1: Tentukan Batas Awal dan Akhir**
+- Batas awal (**left**) = Indeks 0  
+- Batas akhir (**right**) = Indeks 6  
+- Cari elemen tengah:  
+
+$\text{mid} = \frac{\text{left} + \text{right}}{2} = \frac{0 + 6}{2} = 3$
+
+➡️ **Elemen tengah** adalah **20** (data pada indeks 3).  
+
+### 🟠 **Langkah 2: Bandingkan Elemen Tengah dengan Target**
+- Target = 27  
+- Elemen tengah = 20  
+Karena **27 > 20**, lanjut ke **sebelah kanan**.
+
+**Update batas baru:**  
+- Batas awal (**left**) = 4  
+- Batas akhir (**right**) = 6  
+
+---
+
+### 🟠 **Langkah 3: Cari Elemen Tengah Baru**
+
+$\text{mid} = \frac{4 + 6}{2} = 5$
+
+➡️ **Elemen tengah** adalah **35** (data pada indeks 5).  
+
+### 🟠 **Langkah 4: Bandingkan Elemen Tengah dengan Target**
+- Target = 27  
+- Elemen tengah = 35  
+Karena **27 < 35**, lanjut ke **sebelah kiri**.
+
+**Update batas baru:**  
+- Batas awal (**left**) = 4  
+- Batas akhir (**right**) = 4  
+
+---
+
+### 🟠 **Langkah 5: Cari Elemen Tengah Baru**
+
+$\text{mid} = \frac{4 + 4}{2} = 4 $
+
+➡️ **Elemen tengah** adalah **27** (data pada indeks 4).
+
+✅ **Data ditemukan di indeks 4**.  
+
+---
+
+## 📋 **Ringkasan Langkah**
+| Langkah | Left | Right | Mid | Elemen Tengah | Tindakan |
+|:---------|:-----|:-------|:----|:---------------|:-----------|
+| 1          | 0    | 6      | 3  | 20             | Geser ke kanan |
+| 2          | 4    | 6      | 5  | 35             | Geser ke kiri |
+| 3          | 4    | 4      | 4  | 27             | **Ditemukan** |
+
+---
+
+## 💻 **Implementasi Python**
+```python
+def binary_search(data, target):
+    left, right = 0, len(data) - 1
+
+    while left <= right:
+        mid = (left + right) // 2
+
+        if data[mid] == target:
+            return mid
+        elif data[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+
+    return -1
+
+# Data yang sudah diurutkan
+data = [3, 8, 15, 20, 27, 35, 42]
+target = 27
+
+hasil = binary_search(data, target)
+
+if hasil != -1:
+    print(f"Data {target} ditemukan di indeks {hasil}")
+else:
+    print(f"Data {target} tidak ditemukan")
+```
+
+### ✅ **Output**
+```
+Data 27 ditemukan di indeks 4
+```
+
+
+---
+
+## 📋 **Perbandingan Metode Pencarian**
+
+| Aspek                | Pencarian Nilai Ekstrem | Sequential Search | Binary Search |
+|:---------------------|:-----------------------:|:------------------:|:--------------:|
+| **Data Harus Terurut** | ❌ Tidak perlu           | ❌ Tidak perlu       | ✅ Harus terurut |
+| **Efisiensi**          | Kurang efisien untuk data besar | Kurang efisien untuk data besar | Sangat efisien untuk data besar |
+| **Cocok untuk**        | Semua jenis data         | Dataset kecil hingga sedang   | Dataset besar dan terurut |
+
+---
+
+## 📚 **Contoh Kasus Penggunaan**
+1. **Pencarian Nilai Ekstrem** → Mencari suhu tertinggi atau terendah dalam data cuaca.  
+2. **Sequential Search** → Mencari data siswa dalam daftar absen yang belum diurutkan.  
+3. **Binary Search** → Mencari harga saham tertentu dalam daftar harga yang sudah terurut.  
