@@ -1,7 +1,6 @@
 # **Tipe Bentukan Data dan Array dalam Python**
 
-## **1. Definisi Tipe Bentukan Data**
-Tipe bentukan data (Data Structure) adalah cara menyimpan, mengelola, dan mengorganisir data dalam program agar lebih mudah digunakan dan efisien dalam pemrosesan. Python menyediakan beberapa tipe bentukan data yang sering digunakan, yaitu **List, Tuple, Dictionary, dan Set**.
+## **1. Definisi Tipe Data**
 
 ### **1.1 List**
 #### **Definisi**
@@ -161,7 +160,100 @@ Dictionary | Mutable  ✅ | ❌ (Tidak, akses dengan key) | ❌ (Tidak) | ❌ (T
 Set | Mutable  ✅ | ❌ (Tidak) | ❌ (Tidak) | ❌ (Tidak, elemen harus unik) | Kumpulan elemen unik | Operasi himpunan cepat, otomatis menghapus duplikasi | Tidak bisa indexing dan slicing
 Array (NumPy) | Mutable ✅ | ✅ (Ya) | ✅ (Ya) | ✅ (Ya) | Seperti list tetapi lebih efisien | Performa tinggi untuk perhitungan numerik | Harus mengimpor NumPy terlebih dahulu
 ---
-## **3. Latihan Studi Kasus**
+
+# **3. Tipe Bentukan (User-Defined Data Type) di Python**
+
+## 📌 3.1. Apa itu Tipe Bentukan?
+
+Tipe bentukan adalah **tipe data yang didefinisikan sendiri oleh pengguna (programmer)**.  
+Di Python, ini biasanya dibuat menggunakan **class**.  
+Dengan class, kita bisa membuat struktur data yang sesuai kebutuhan, seperti `Mahasiswa`, `Produk`, `Titik2D`, dll.
+
+---
+
+## 🧱 3.2. Struktur Dasar Class di Python
+
+```python
+class NamaClass:
+    def __init__(self, atribut1, atribut2):
+        self.atribut1 = atribut1
+        self.atribut2 = atribut2
+
+    def method(self):
+        # aksi/metode
+        pass
+```
+
+---
+
+## 🎓 3.3. Contoh: Tipe Bentukan untuk Mahasiswa
+
+```python
+class Mahasiswa:
+    def __init__(self, nama, nim, jurusan):
+        self.nama = nama
+        self.nim = nim
+        self.jurusan = jurusan
+
+    def tampilkan_info(self):
+        print(f"Nama: {self.nama}")
+        print(f"NIM: {self.nim}")
+        print(f"Jurusan: {self.jurusan}")
+```
+
+### ✅ Contoh Penggunaan:
+
+```python
+mhs1 = Mahasiswa("Rizal Rahman", "12345678", "Teknik Informatika")
+mhs1.tampilkan_info()
+```
+
+---
+
+## 📍 3.4. Contoh Lain: Tipe Bentukan untuk Titik 2D
+
+```python
+class Titik2D:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    def hitung_jarak(self, titik_lain):
+        return ((self.x - titik_lain.x)**2 + (self.y - titik_lain.y)**2)**0.5
+```
+
+### ✅ Contoh Penggunaan:
+
+```python
+t1 = Titik2D(0, 0)
+t2 = Titik2D(3, 4)
+print("Jarak antar titik:", t1.hitung_jarak(t2))  # Output: 5.0
+```
+
+---
+
+## 🔎 3.5. Keuntungan Menggunakan Tipe Bentukan
+
+- Menyederhanakan program kompleks  
+- Bisa digunakan ulang (reusable)  
+- Mempermudah organisasi data  
+- Dasar dari pemrograman berorientasi objek (OOP)  
+
+---
+
+## 📚 3.6. Istilah Penting
+
+| Istilah     | Penjelasan                                  |
+|-------------|----------------------------------------------|
+| `class`     | Cetakan/kerangka untuk membuat objek         |
+| `__init__`  | Fungsi khusus untuk inisialisasi (constructor) |
+| `self`      | Merujuk pada objek itu sendiri               |
+| atribut     | Variabel yang dimiliki oleh class            |
+| method      | Fungsi yang dimiliki oleh class              |
+
+---
+
+## **4. Latihan Studi Kasus**
 1. **Data Mahasiswa**: Budi adalah seorang mahasiswa yang ingin menyimpan data teman-temannya dalam bentuk dictionary. Dia ingin menambahkan nama, umur, dan jurusan teman-temannya, serta mengupdate data jika ada perubahan.
 2. **Pengolahan Nilai Siswa**: Seorang guru memiliki daftar nilai siswa dalam list. Guru tersebut ingin mencari nilai rata-rata, nilai tertinggi, dan urutan nilai dari terkecil ke terbesar.
 3. **Analisis Suhu Harian**: Sebuah stasiun cuaca mencatat suhu harian selama sebulan menggunakan array NumPy. Mereka ingin mengetahui suhu rata-rata, suhu tertinggi, dan tren suhu dalam beberapa hari terakhir.
