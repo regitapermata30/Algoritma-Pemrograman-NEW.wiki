@@ -210,7 +210,7 @@ mhs1.tampilkan_info()
 
 ---
 
-## 📍 3.4. Contoh Lain: Tipe Bentukan untuk Titik 2D
+### 📍 3.4. Contoh Lain: Tipe Bentukan untuk Titik 2D
 
 ```python
 class Titik2D:
