@@ -161,9 +161,9 @@ Set | Mutable  ✅ | ❌ (Tidak) | ❌ (Tidak) | ❌ (Tidak, elemen harus unik) 
 Array (NumPy) | Mutable ✅ | ✅ (Ya) | ✅ (Ya) | ✅ (Ya) | Seperti list tetapi lebih efisien | Performa tinggi untuk perhitungan numerik | Harus mengimpor NumPy terlebih dahulu
 ---
 
-# **3. Tipe Bentukan (User-Defined Data Type) di Python**
+## **3. Tipe Bentukan (User-Defined Data Type) di Python**
 
-## 📌 3.1. Apa itu Tipe Bentukan?
+### 📌 3.1. Apa itu Tipe Bentukan?
 
 Tipe bentukan adalah **tipe data yang didefinisikan sendiri oleh pengguna (programmer)**.  
 Di Python, ini biasanya dibuat menggunakan **class**.  
@@ -171,7 +171,7 @@ Dengan class, kita bisa membuat struktur data yang sesuai kebutuhan, seperti `Ma
 
 ---
 
-## 🧱 3.2. Struktur Dasar Class di Python
+### 🧱 3.2. Struktur Dasar Class di Python
 
 ```python
 class NamaClass:
@@ -186,7 +186,7 @@ class NamaClass:
 
 ---
 
-## 🎓 3.3. Contoh: Tipe Bentukan untuk Mahasiswa
+###🎓 3.3. Contoh: Tipe Bentukan untuk Mahasiswa
 
 ```python
 class Mahasiswa:
@@ -201,7 +201,7 @@ class Mahasiswa:
         print(f"Jurusan: {self.jurusan}")
 ```
 
-### ✅ Contoh Penggunaan:
+#### ✅ Contoh Penggunaan:
 
 ```python
 mhs1 = Mahasiswa("Rizal Rahman", "12345678", "Teknik Informatika")
@@ -222,7 +222,7 @@ class Titik2D:
         return ((self.x - titik_lain.x)**2 + (self.y - titik_lain.y)**2)**0.5
 ```
 
-### ✅ Contoh Penggunaan:
+#### ✅ Contoh Penggunaan:
 
 ```python
 t1 = Titik2D(0, 0)
@@ -232,7 +232,7 @@ print("Jarak antar titik:", t1.hitung_jarak(t2))  # Output: 5.0
 
 ---
 
-## 🔎 3.5. Keuntungan Menggunakan Tipe Bentukan
+### 🔎 3.5. Keuntungan Menggunakan Tipe Bentukan
 
 - Menyederhanakan program kompleks  
 - Bisa digunakan ulang (reusable)  
@@ -241,7 +241,7 @@ print("Jarak antar titik:", t1.hitung_jarak(t2))  # Output: 5.0
 
 ---
 
-## 📚 3.6. Istilah Penting
+### 📚 3.6. Istilah Penting
 
 | Istilah     | Penjelasan                                  |
 |-------------|----------------------------------------------|
