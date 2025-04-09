@@ -204,7 +204,7 @@ class Mahasiswa:
 #### ✅ Contoh Penggunaan:
 
 ```python
-mhs1 = Mahasiswa("Rizal Rahman", "12345678", "Teknik Informatika")
+mhs1 = Mahasiswa("Walid", "12345678", "Teknik Informatika")
 mhs1.tampilkan_info()
 ```
 
