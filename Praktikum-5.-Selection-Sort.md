@@ -11,7 +11,7 @@ Prosesnya seperti ini :
 
 ## 3. Ilustrasi Langkah demi Langkah
 ```python
-[29, 10, 14, 37, 13]
+[11, 25, 12, 22, 64]
 ```
 **Langkah-langkahnya:**
 
@@ -58,8 +58,13 @@ data = [64, 25, 12, 22, 11]
 print("Sebelum diurutkan:", data)
 print("Setelah diurutkan:", selection_sort(data))
 ```
+Output:
+```python
+Sebelum diurutkan: [64, 25, 12, 22, 11]
+Setelah diurutkan: [11, 12, 22, 25, 64]
+```
 
-****Versi Descending (Besar ke Kecil)
+**Versi Descending (Besar ke Kecil)**
 ```python
 def selection_sort_desc(arr):
     n = len(arr)
@@ -73,4 +78,8 @@ def selection_sort_desc(arr):
 
 data = [64, 25, 12, 22, 11]
 print("Descending:", selection_sort_desc(data))
+```
+Output:
+```python
+Descending: [64, 25, 22, 12, 11]
 ```
