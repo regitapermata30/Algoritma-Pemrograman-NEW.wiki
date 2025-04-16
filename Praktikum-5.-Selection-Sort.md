@@ -83,3 +83,5 @@ Output:
 ```
 Descending: [64, 25, 22, 12, 11]
 ```
+## Latihan Soal
+Buatlah list dengan perulangan 0-15, dan gunakan selection sort untuk mengurutkan dalam bentuk Descending 
