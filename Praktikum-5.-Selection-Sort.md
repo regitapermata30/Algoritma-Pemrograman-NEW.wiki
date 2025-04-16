@@ -59,7 +59,7 @@ print("Sebelum diurutkan:", data)
 print("Setelah diurutkan:", selection_sort(data))
 ```
 Output:
-```python
+```
 Sebelum diurutkan: [64, 25, 12, 22, 11]
 Setelah diurutkan: [11, 12, 22, 25, 64]
 ```
@@ -80,6 +80,6 @@ data = [64, 25, 12, 22, 11]
 print("Descending:", selection_sort_desc(data))
 ```
 Output:
-```python
+```
 Descending: [64, 25, 22, 12, 11]
 ```
