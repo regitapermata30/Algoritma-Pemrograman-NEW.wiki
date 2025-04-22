@@ -10,3 +10,21 @@ GUI atau Graphical User Interface adalah antarmuka pengguna yang memungkinkan in
    | `PyQt / PySide` | Tampilan lebih modern, cocok untuk aplikasi besar |
    | `Kivy` | Untuk aplikasi mobile dan touch |
    | `customtkinter` | Versi modern dari Tkinter dengan dark mode |
+
+## 3. Struktur Datar Tkinter
+```python
+import tkinter as tk
+
+# Buat window utama
+window = tk.Tk()
+window.title("Judul Aplikasi")
+window.geometry("300x200")
+
+# Tambah widget (misal label)
+label = tk.Label(window, text="Halo Dunia!")
+label.pack()
+
+# Jalankan aplikasi
+window.mainloop()
+
+```
