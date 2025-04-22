@@ -25,7 +25,7 @@ label.pack(pady=10)
 
 root.mainloop()
 ```
-### Contoh Implementasi Tkinter
+### Contoh WIdget Tkinter
 
 **Button**
 ```python
@@ -77,4 +77,11 @@ ttk.Button(root, text="Cek", command=cetak_input).pack()
 # Menjalankan aplikasi
 root.mainloop()
 
+```
+
+**Chombox**
+
+### Penerapan Tkinter
+**Kalkulator Sederhana**
+```python
 ```
