@@ -27,7 +27,7 @@ root.mainloop()
 ```
 ### a. Contoh WIdget Tkinter
 
-**Button**
+* **Button**
 ```python
 import tkinter as tk
 from tkinter import ttk
@@ -53,7 +53,7 @@ button.pack()
 root.mainloop()
 ```
 
-**Entry**
+* **Entry**
 ```python
 import tkinter as tk
 from tkinter import ttk
@@ -79,7 +79,7 @@ root.mainloop()
 
 ```
 
-**Chombobox**
+* **Chombobox**
 ```python
 import tkinter as tk
 from tkinter import ttk
@@ -104,9 +104,45 @@ root.mainloop()
 
 ```
 
+* **Grid**
+```python
+import tkinter as tk
+from tkinter import ttk
+
+# Jendela utama
+root = tk.Tk()
+root.title("Contoh Grid Layout")
+root.geometry("300x150")
+
+# Label dan Entry untuk "Nama"
+label1 = ttk.Label(root, text="Nama:")
+label1.grid(row=0, column=0, padx=5, pady=5, sticky='W')
+
+entry1 = ttk.Entry(root)
+entry1.grid(row=0, column=1, padx=5, pady=5)
+
+# Label dan Entry untuk "Email"
+label2 = ttk.Label(root, text="Email:")
+label2.grid(row=1, column=0, padx=5, pady=5, sticky='W')
+
+entry2 = ttk.Entry(root)
+entry2.grid(row=1, column=1, padx=5, pady=5)
+
+# Tombol submit
+def submit():
+    print("Nama:", entry1.get())
+    print("Email:", entry2.get())
+
+submit_btn = ttk.Button(root, text="Submit", command=submit)
+submit_btn.grid(row=2, column=1, padx=5, pady=10, sticky='E')
+
+# Jalankan aplikasi
+root.mainloop()
+```
+
 ### b. Penerapan Tkinter
 
-**Form Input Nama**
+* **Form Input Nama**
 ```python
 # Aplikasi 1: Form Input Nama
 import tkinter as tk
@@ -141,7 +177,7 @@ tombol.pack(pady=5)
 root.mainloop()
 ```
 
-**Kalkulator Sederhana**
+* **Kalkulator Sederhana**
 ```python
 # Aplikasi 2: Kalkulator Penjumlahan
 import tkinter as tk
