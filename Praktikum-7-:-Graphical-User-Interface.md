@@ -80,6 +80,29 @@ root.mainloop()
 ```
 
 **Chombox**
+```python
+import tkinter as tk
+from tkinter import ttk
+
+# Membuat jendela utama
+root = tk.Tk()
+root.title("Contoh Combo dan Checkbox")
+root.geometry("300x200")
+
+# Combobox
+combo = ttk.Combobox(root, values=["Pilihan 1", "Pilihan 2", "Pilihan 3"])
+combo.pack(pady=10)
+combo.set("Pilih salah satu")
+
+# Checkbox
+cek = tk.BooleanVar()
+check = ttk.Checkbutton(root, text="Saya setuju", variable=cek)
+check.pack(pady=10)
+
+# Menjalankan aplikasi
+root.mainloop()
+
+```
 
 ### Penerapan Tkinter
 **Kalkulator Sederhana**
