@@ -7,7 +7,7 @@ GUI atau Graphical User Interface adalah antarmuka pengguna yang memungkinkan in
 - tkinter: library GUI bawaan Python
 - ttk: bagian dari tkinter dengan tampilan modern
 
-## 2. Struktur Datar Tkinter
+## 2. Struktur Dasar Tkinter
 
 ```python
 import tkinter as tk
@@ -25,7 +25,7 @@ label.pack(pady=10)
 
 root.mainloop()
 ```
-### a. Contoh WIdget Tkinter
+### a. Contoh Widget Tkinter
 
 * **Button**
 ```python
