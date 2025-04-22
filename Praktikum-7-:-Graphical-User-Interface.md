@@ -3,28 +3,78 @@
 ## 1. Apa Itu GUI?
 GUI atau Graphical User Interface adalah antarmuka pengguna yang memungkinkan interaksi antara pengguna dan perangkat lunak melalui elemen-elemen visual seperti tombol, ikon, menu, jendela, dan gambar. Dengan GUI, pengguna tidak perlu mengetikkan perintah secara manual, melainkan cukup menggunakan mouse atau sentuhan untuk menjalankan perintah yang diinginkan.
 
-## 2. Library GUI dalam Python
-| Library| Kegunaan |
-   |--------|----------|
-   | `Tkinter` | Bawaan Python, mudah dipelajari |
-   | `PyQt / PySide` | Tampilan lebih modern, cocok untuk aplikasi besar |
-   | `Kivy` | Untuk aplikasi mobile dan touch |
-   | `customtkinter` | Versi modern dari Tkinter dengan dark mode |
+### Apa Itu Tkinter dan TTK?
+- tkinter: library GUI bawaan Python
+- ttk: bagian dari tkinter dengan tampilan modern
 
-## 3. Struktur Datar Tkinter
+## 2. Struktur Datar Tkinter
+
 ```python
 import tkinter as tk
 
 # Buat window utama
-window = tk.Tk()
-window.title("Judul Aplikasi")
-window.geometry("300x200")
+import tkinter as tk
+from tkinter import ttk
 
-# Tambah widget (misal label)
-label = tk.Label(window, text="Halo Dunia!")
+root = tk.Tk()
+root.title("Contoh GUI")
+root.geometry("300x200")
+
+label = ttk.Label(root, text="Halo, Dunia!")
+label.pack(pady=10)
+
+root.mainloop()
+```
+### Contoh Implementasi Tkinter
+
+**Button**
+```python
+import tkinter as tk
+from tkinter import ttk
+
+# Membuat jendela utama
+root = tk.Tk()
+root.title("Contoh GUI dengan Button")
+root.geometry("300x200")
+
+# Label
+label = ttk.Label(root, text="Ini label")
 label.pack()
 
-# Jalankan aplikasi
-window.mainloop()
+# Fungsi untuk tombol
+def tombol_ditekan():
+    print("Tombol ditekan!")
+
+# Button
+button = ttk.Button(root, text="Klik Aku", command=tombol_ditekan)
+button.pack()
+
+# Menjalankan aplikasi
+root.mainloop()
+```
+
+**Entry**
+```python
+import tkinter as tk
+from tkinter import ttk
+
+# Membuat jendela utama
+root = tk.Tk()
+root.title("Contoh Input dengan Entry")
+root.geometry("300x200")
+
+# Membuat widget Entry untuk input teks
+entry = ttk.Entry(root)
+entry.pack(pady=10)
+
+# Fungsi untuk mencetak input dari Entry
+def cetak_input():
+    print("Isi:", entry.get())
+
+# Membuat tombol untuk memanggil fungsi cetak_input
+ttk.Button(root, text="Cek", command=cetak_input).pack()
+
+# Menjalankan aplikasi
+root.mainloop()
 
 ```
