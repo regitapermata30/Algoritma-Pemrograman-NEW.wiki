@@ -1,220 +1,312 @@
-# Graphical User Interface
+# 1. Graphical User Interface
 
-## 1. Apa Itu GUI?
+## Apa Itu GUI?
 GUI atau Graphical User Interface adalah antarmuka pengguna yang memungkinkan interaksi antara pengguna dan perangkat lunak melalui elemen-elemen visual seperti tombol, ikon, menu, jendela, dan gambar. Dengan GUI, pengguna tidak perlu mengetikkan perintah secara manual, melainkan cukup menggunakan mouse atau sentuhan untuk menjalankan perintah yang diinginkan.
 
-### Apa Itu Tkinter dan TTK?
-- tkinter: library GUI bawaan Python
-- ttk: bagian dari tkinter dengan tampilan modern
 
-## 2. Struktur Dasar Tkinter
+---
+
+# 2. Pengenalan TTKBootstrap
+
+## Apa Itu TTKBootstrap?
+
+- `ttkbootstrap` adalah **library Python** berbasis **Tkinter**.
+- Tujuannya: membuat tampilan GUI **lebih modern, keren, dan responsif**.
+- Terinspirasi dari framework web **Bootstrap**.
+- Sangat cocok untuk membuat aplikasi desktop Python yang terlihat **profesional**.
+
+---
+
+# 2. Instalasi TTKBootstrap
+
+## Cara Instal:
+
+Buka terminal/cmd, lalu ketik:
 
 ```python
-import tkinter as tk
-
-# Buat window utama
-import tkinter as tk
-from tkinter import ttk
-
-root = tk.Tk()
-root.title("Contoh GUI")
-root.geometry("300x200")
-
-label = ttk.Label(root, text="Halo, Dunia!")
-label.pack(pady=10)
-
-root.mainloop()
+pip install ttkbootstrap
 ```
-### a. Contoh Widget Tkinter
 
-* **Button**
+Atau kalau pakai Conda:
+
 ```python
-import tkinter as tk
-from tkinter import ttk
+conda install -c conda-forge ttkbootstrap
+```
 
-# Membuat jendela utama
-root = tk.Tk()
-root.title("Contoh GUI dengan Button")
-root.geometry("300x200")
+---
 
-# Label
-label = ttk.Label(root, text="Ini label")
+# 3. Struktur Dasar Program
+
+Template sederhana pakai `ttkbootstrap`:
+
+```python
+import ttkbootstrap as ttk
+
+app = ttk.Window(themename="flatly")  # Membuat window dengan tema
+app.mainloop()
+```
+
+Keterangan:
+- `Window()` ganti `Tk()` dari tkinter.
+- `themename` pilih dari tema-tema keren bawaan.
+
+---
+
+## Mengenal Thema
+
+Contoh tema yang bisa kamu pakai:
+- flatly
+- superhero
+- darkly
+- cosmo
+- solar
+- vapor
+- morph
+- minty
+- journal
+- pulse
+
+Cara cek semua tema:
+
+```python
+import ttkbootstrap as ttk
+print(ttk.Style().theme_names())
+```
+
+---
+
+# 4. Membuat Widget Dasar
+
+## 4.1 Label
+
+Menampilkan teks.
+
+```python
+label = ttk.Label(app, text="Halo Dunia")
 label.pack()
-
-# Fungsi untuk tombol
-def tombol_ditekan():
-    print("Tombol ditekan!")
-
-# Button
-button = ttk.Button(root, text="Klik Aku", command=tombol_ditekan)
-button.pack()
-
-# Menjalankan aplikasi
-root.mainloop()
 ```
 
-* **Entry**
+## 4.2 Button
+
+Tombol untuk klik.
+
 ```python
-import tkinter as tk
-from tkinter import ttk
+def klik():
+    print("Tombol Diklik!")
 
-# Membuat jendela utama
-root = tk.Tk()
-root.title("Contoh Input dengan Entry")
-root.geometry("300x200")
-
-# Membuat widget Entry untuk input teks
-entry = ttk.Entry(root)
-entry.pack(pady=10)
-
-# Fungsi untuk mencetak input dari Entry
-def cetak_input():
-    print("Isi:", entry.get())
-
-# Membuat tombol untuk memanggil fungsi cetak_input
-ttk.Button(root, text="Cek", command=cetak_input).pack()
-
-# Menjalankan aplikasi
-root.mainloop()
-
+btn = ttk.Button(app, text="Klik Aku", command=klik, bootstyle="success")
+btn.pack()
 ```
 
-* **Chombobox**
+## 4.3 Entry (Input 1 baris)
+
+Kotak input teks.
+
 ```python
-import tkinter as tk
-from tkinter import ttk
-
-# Membuat jendela utama
-root = tk.Tk()
-root.title("Contoh Combo dan Checkbox")
-root.geometry("300x200")
-
-# Combobox
-combo = ttk.Combobox(root, values=["Pilihan 1", "Pilihan 2", "Pilihan 3"])
-combo.pack(pady=10)
-combo.set("Pilih salah satu")
-
-# Checkbox
-cek = tk.BooleanVar()
-check = ttk.Checkbutton(root, text="Saya setuju", variable=cek)
-check.pack(pady=10)
-
-# Menjalankan aplikasi
-root.mainloop()
-
+entry = ttk.Entry(app)
+entry.pack()
 ```
 
-* **Grid**
+## 4.4 Text (Input Multi Baris)
+
 ```python
-import tkinter as tk
-from tkinter import ttk
-
-# Jendela utama
-root = tk.Tk()
-root.title("Contoh Grid Layout")
-root.geometry("300x150")
-
-# Label dan Entry untuk "Nama"
-label1 = ttk.Label(root, text="Nama:")
-label1.grid(row=0, column=0, padx=5, pady=5, sticky='W')
-
-entry1 = ttk.Entry(root)
-entry1.grid(row=0, column=1, padx=5, pady=5)
-
-# Label dan Entry untuk "Email"
-label2 = ttk.Label(root, text="Email:")
-label2.grid(row=1, column=0, padx=5, pady=5, sticky='W')
-
-entry2 = ttk.Entry(root)
-entry2.grid(row=1, column=1, padx=5, pady=5)
-
-# Tombol submit
-def submit():
-    print("Nama:", entry1.get())
-    print("Email:", entry2.get())
-
-submit_btn = ttk.Button(root, text="Submit", command=submit)
-submit_btn.grid(row=2, column=1, padx=5, pady=10, sticky='E')
-
-# Jalankan aplikasi
-root.mainloop()
+text = ttk.Text(app, width=30, height=5)
+text.pack()
 ```
 
-### b. Penerapan Tkinter
+---
 
-* **Form Input Nama**
+# 5. Widget Pilihan
+
+## 5.1 Combobox (Dropdown)
+
 ```python
-# Aplikasi 1: Form Input Nama
-import tkinter as tk
-from tkinter import ttk
+combo = ttk.Combobox(app, values=["Apel", "Jeruk", "Mangga"])
+combo.pack()
+```
 
-root = tk.Tk()
-root.title("Form Nama")
-root.geometry("300x150")
+## 5.2 Spinbox (Angka Naik Turun)
 
-# Label judul
-judul = ttk.Label(root, text="Masukkan Nama:")
-judul.pack(pady=5)
+```python
+spin = ttk.Spinbox(app, from_=0, to=10)
+spin.pack()
+```
 
-# Entry untuk input nama
-entry_nama = ttk.Entry(root)
-entry_nama.pack(pady=5)
+## 5.3 Checkbutton (Centang)
 
-# Label untuk hasil
-label_hasil = ttk.Label(root, text="")
-label_hasil.pack(pady=5)
+```python
+cek_var = ttk.IntVar()
+cek = ttk.Checkbutton(app, text="Saya setuju", variable=cek_var)
+cek.pack()
+```
 
-# Fungsi untuk menampilkan nama
-def tampilkan_nama():
+## 5.4 Radiobutton (Pilihan 1)
+
+```python
+gender = ttk.StringVar()
+
+pria = ttk.Radiobutton(app, text="Pria", variable=gender, value="pria")
+wanita = ttk.Radiobutton(app, text="Wanita", variable=gender, value="wanita")
+
+pria.pack()
+wanita.pack()
+```
+
+---
+
+# 6. Widget Tambahan Keren
+
+## 6.1 Progressbar
+
+```python
+progress = ttk.Progressbar(app, length=200)
+progress.pack()
+progress.start()
+```
+
+## 6.2 Scale (Slider Geser)
+
+```python
+scale = ttk.Scale(app, from_=0, to=100)
+scale.pack()
+```
+
+---
+
+# 7. Membuat Layout Rapi
+
+## 7.1 Frame
+
+Wadah untuk ngelompokkan widget.
+
+```python
+frame = ttk.Frame(app)
+frame.pack(padx=10, pady=10)
+```
+
+## 7.2 Separator
+
+Buat garis pembatas.
+
+```python
+sep = ttk.Separator(app, orient="horizontal")
+sep.pack(fill="x", pady=10)
+```
+
+## 7.3 PanedWindow (Panel Geser)
+
+```python
+paned = ttk.PanedWindow(app, orient="horizontal")
+frame1 = ttk.Frame(paned, width=100)
+frame2 = ttk.Frame(paned, width=100)
+
+paned.add(frame1)
+paned.add(frame2)
+paned.pack(fill="both", expand=True)
+```
+
+## 7.4 Labelframe (Frame Berjudul)
+
+```python
+labelframe = ttk.Labelframe(app, text="Data Diri")
+labelframe.pack(padx=10, pady=10)
+```
+
+---
+
+# 8. Widget Lanjutan
+
+## 8.1 Notebook (Tab Menu)
+
+```python
+notebook = ttk.Notebook(app)
+tab1 = ttk.Frame(notebook)
+tab2 = ttk.Frame(notebook)
+
+notebook.add(tab1, text="Tab 1")
+notebook.add(tab2, text="Tab 2")
+notebook.pack(expand=True, fill="both")
+```
+
+## 8.2 Treeview (Tabel Data)
+
+```python
+tree = ttk.Treeview(app, columns=("Nama", "Umur"), show="headings")
+tree.heading("Nama", text="Nama")
+tree.heading("Umur", text="Umur")
+tree.insert("", "end", values=("Rizal", 22))
+tree.pack()
+```
+
+---
+
+# 9. Fitur Tambahan Widget
+
+Semua widget mendukung opsi tambahan:
+- `bootstyle` → untuk warna/style
+- `state="disabled"` → nonaktifkan
+- `padding` → jarak dalam frame
+- `cursor="hand2"` → ganti kursor
+- `command=` → untuk aksi klik (khusus Button, Checkbutton, dll)
+
+---
+
+# 10. Project Mini: Aplikasi Form Pendaftaran
+
+Yuk langsung praktek kecil!
+
+```python
+import ttkbootstrap as ttk
+from ttkbootstrap.constants import *
+
+def kirim():
     nama = entry_nama.get()
-    label_hasil.config(text=f"Halo, {nama}!")
+    email = entry_email.get()
+    label_hasil.config(text=f"Terima kasih, {nama}! Email: {email}")
 
-# Tombol untuk memicu fungsi tampilkan_nama
-tombol = ttk.Button(root, text="Tampilkan", command=tampilkan_nama)
-tombol.pack(pady=5)
+app = ttk.Window(themename="minty", title="Form Pendaftaran", size=(400, 300))
 
-# Menjalankan aplikasi
-root.mainloop()
+frame = ttk.Frame(app, padding=20)
+frame.pack()
+
+ttk.Label(frame, text="Nama:").grid(row=0, column=0, pady=5, sticky="w")
+entry_nama = ttk.Entry(frame, width=30)
+entry_nama.grid(row=0, column=1, pady=5)
+
+ttk.Label(frame, text="Email:").grid(row=1, column=0, pady=5, sticky="w")
+entry_email = ttk.Entry(frame, width=30)
+entry_email.grid(row=1, column=1, pady=5)
+
+btn = ttk.Button(frame, text="Kirim", command=kirim, bootstyle="success")
+btn.grid(row=2, columnspan=2, pady=10)
+
+label_hasil = ttk.Label(app, text="")
+label_hasil.pack(pady=10)
+
+app.mainloop()
 ```
 
-* **Kalkulator Sederhana**
-```python
-# Aplikasi 2: Kalkulator Penjumlahan
-import tkinter as tk
-from tkinter import ttk
+---
 
-root = tk.Tk()
-root.title("Kalkulator Sederhana")
-root.geometry("300x200")
+# 11. Tips dan Trik
 
-# Label dan Entry untuk Angka 1
-ttk.Label(root, text="Angka 1:").pack(pady=5)
-angka1_entry = ttk.Entry(root)
-angka1_entry.pack()
+✅ Pilih `theme` sesuai mood aplikasi.  
+✅ Gunakan kombinasi `frame` + `grid()` untuk layout rapi.  
+✅ Jangan takut pakai warna dengan `bootstyle`.  
+✅ Pakai `pack(fill="both", expand=True)` untuk aplikasi responsif.  
+✅ Pelajari dokumentasi resmi: [[ttkbootstrap.readthedocs.io](https://ttkbootstrap.readthedocs.io/)](https://ttkbootstrap.readthedocs.io)
 
-# Label dan Entry untuk Angka 2
-ttk.Label(root, text="Angka 2:").pack(pady=5)
-angka2_entry = ttk.Entry(root)
-angka2_entry.pack()
+---
 
-# Label hasil
-hasil_label = ttk.Label(root, text="Hasil = ")
-hasil_label.pack(pady=10)
+# PENUTUP
 
-# Fungsi untuk menghitung jumlah
-def hitung_jumlah():
-    try:
-        angka1 = float(angka1_entry.get())
-        angka2 = float(angka2_entry.get())
-        hasil = angka1 + angka2
-        hasil_label.config(text=f"Hasil = {hasil}")
-    except ValueError:
-        hasil_label.config(text="Masukkan angka yang valid!")
+Dengan `ttkbootstrap`, kamu **gak perlu pusing** mikirin desain GUI dari nol.  
+Tinggal pakai widget yang sudah disiapkan → atur tema → buat aplikasi kerenmu! ✨
 
-# Tombol hitung
-ttk.Button(root, text="Hitung", command=hitung_jumlah).pack()
-
-# Jalankan aplikasi
-root.mainloop()
-```
+Selamat mencoba dan berkarya! 🚀  
+Kalau mau lanjut dibuatkan juga **project nyata** kayak:
+- Aplikasi To-Do List
+- Sistem Login User
+- Mini Kasir
+- atau bahkan Dashboard Data
 
