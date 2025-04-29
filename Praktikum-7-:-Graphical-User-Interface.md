@@ -311,15 +311,4 @@ app.mainloop()
 
 ---
 
-# PENUTUP
-
-Dengan `ttkbootstrap`, kamu **gak perlu pusing** mikirin desain GUI dari nol.  
-Tinggal pakai widget yang sudah disiapkan → atur tema → buat aplikasi kerenmu! ✨
-
-Selamat mencoba dan berkarya! 🚀  
-Kalau mau lanjut dibuatkan juga **project nyata** kayak:
-- Aplikasi To-Do List
-- Sistem Login User
-- Mini Kasir
-- atau bahkan Dashboard Data
 
