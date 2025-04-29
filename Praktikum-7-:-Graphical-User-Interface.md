@@ -208,10 +208,23 @@ paned.pack(fill="both", expand=True)
 ## 7.4 Labelframe (Frame Berjudul)
 
 ```python
-labelframe = ttk.Labelframe(app, text="Data Diri")
+labelframe = ttk.LabelFrame(app, text="Data Diri", bootstyle="info")
+labelframe.config(width=200, height=100)
 labelframe.pack(padx=10, pady=10)
 ```
 
+```python
+# Membuat LabelFrame
+labelframe = ttk.LabelFrame(app, text="Data Diri", bootstyle="primary")
+labelframe.pack(padx=10, pady=10, fill=X)
+
+# Menambahkan widget di dalam LabelFrame
+ttk.Label(labelframe, text="Nama:").pack(anchor=W, padx=5, pady=2)
+ttk.Entry(labelframe).pack(fill=X, padx=5, pady=2)
+
+ttk.Label(labelframe, text="Umur:").pack(anchor=W, padx=5, pady=2)
+ttk.Entry(labelframe).pack(fill=X, padx=5, pady=2)
+```
 ---
 
 # 8. Widget Lanjutan
