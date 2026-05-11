@@ -87,11 +87,11 @@ Descending: [64, 25, 22, 12, 11]
 ## Latihan Soal
 Urutkan nilai ulangan mahasiswa dari yang terkecil
 
-Budi : 80
-Ica : 95
-Astuti : 87
-Dion : 90
-Joni : 70
-Susi : 88
-Ella : 82
+Budi : 80,
+Ica : 95,
+Astuti : 87,
+Dion : 90,
+Joni : 70,
+Susi : 88,
+Ella : 82,
 Edi : 96
