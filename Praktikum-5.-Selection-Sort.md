@@ -85,4 +85,13 @@ Output:
 Descending: [64, 25, 22, 12, 11]
 ```
 ## Latihan Soal
-Buatlah list dengan perulangan 0-15, dan gunakan selection sort untuk mengurutkan dalam bentuk Descending 
+Urutkan nilai ulangan mahasiswa dari yang terkecil
+
+Budi : 80
+Ica : 95
+Astuti : 87
+Dion : 90
+Joni : 70
+Susi : 88
+Ella : 82
+Edi : 96
