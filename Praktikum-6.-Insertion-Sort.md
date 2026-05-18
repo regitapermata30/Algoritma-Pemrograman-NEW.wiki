@@ -55,4 +55,16 @@ Hasil setelah diurutkan: [1, 2, 3, 4, 5]
 ### ❌ Kekurangan:
 - Kurang efisien untuk dataset besar (kompleksitas waktu O(n²))
 
+
+
 ## Latihan Soal
+
+Susi belanja untuk kebutuhan kuliah di Mr. DIY, urutakan struk belanja sesuai dengan tanggalnya
+
+1. 12/05/2025
+2. 1/05/2025
+3. 8/05/2025
+4. 11/05/2025
+5. 13/05/2025
+6. 9/05/2025
+7. 15/05/2025
