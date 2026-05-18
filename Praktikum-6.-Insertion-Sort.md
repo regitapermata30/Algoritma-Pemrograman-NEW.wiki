@@ -54,3 +54,5 @@ Hasil setelah diurutkan: [1, 2, 3, 4, 5]
 
 ### ❌ Kekurangan:
 - Kurang efisien untuk dataset besar (kompleksitas waktu O(n²))
+
+## Latihan Soal
