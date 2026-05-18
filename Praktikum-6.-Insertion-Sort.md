@@ -59,12 +59,13 @@ Hasil setelah diurutkan: [1, 2, 3, 4, 5]
 
 ## Latihan Soal
 
-Susi belanja untuk kebutuhan kuliah di Mr. DIY, urutakan struk belanja sesuai dengan tanggalnya
+Susi belanja untuk kebutuhan kuliah di Mr. DIY, urutkan struk belanja sesuai dengan tanggalnya
 
-1. 12/05/2025
-2. 1/05/2025
-3. 8/05/2025
-4. 11/05/2025
-5. 13/05/2025
-6. 9/05/2025
-7. 15/05/2025
+1. 12/05/2025 Buku, Pensil dan Kertas Lipat
+2. 1/05/2025 Lem dan Gunting
+3. 8/05/2025 Kertas Hvs
+4. 11/05/2025 Pensil Warna
+5. 13/05/2025 Penghapus dan Cutter
+6. 9/05/2025 Cat Air, Kuas dan Kanvas
+7. 15/05/2025 Buku Gambar dan Boneka Nailong
+
